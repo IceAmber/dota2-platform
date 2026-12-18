@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T12:39:53+00:00",
-  "data_date": "2026-12-17",
+  "generated_at": "2026-12-18T12:15:35+00:00",
+  "data_date": "2026-12-18",
   "source_url": "https://api.opendota.com/api/heroStats",
   "version": 1,
   "min_pub_pick": 5000,
-  "total_pub_picks": 28844008,
+  "total_pub_picks": 28510935,
   "heroes": [
     {
       "id": 150,
@@ -18,18 +18,18 @@
         "Pusher",
         "Durable"
       ],
-      "pub_pick": 1341539,
-      "pub_win": 659365,
-      "pub_winrate": 49.15,
+      "pub_pick": 1238426,
+      "pub_win": 614260,
+      "pub_winrate": 49.6,
       "pub_ban": 0,
-      "pick_share_pct": 4.651,
-      "pro_pick": 1,
+      "pick_share_pct": 4.344,
+      "pro_pick": 0,
       "pro_win": 0,
-      "pro_winrate": 0.0,
+      "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 78,
+      "winrate_rank": 68,
       "pick_rank": 1,
-      "pro_rank": 104,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -43,18 +43,18 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 752572,
-      "pub_win": 371413,
-      "pub_winrate": 49.35,
+      "pub_pick": 742074,
+      "pub_win": 365493,
+      "pub_winrate": 49.25,
       "pub_ban": 0,
-      "pick_share_pct": 2.609,
-      "pro_pick": 2,
+      "pick_share_pct": 2.603,
+      "pro_pick": 1,
       "pro_win": 1,
-      "pro_winrate": 50.0,
-      "pro_ban": 3,
-      "winrate_rank": 73,
+      "pro_winrate": 100.0,
+      "pro_ban": 2,
+      "winrate_rank": 75,
       "pick_rank": 2,
-      "pro_rank": 79,
+      "pro_rank": 88,
       "is_gap": false
     },
     {
@@ -66,15 +66,15 @@
         "Carry",
         "Nuker"
       ],
-      "pub_pick": 583281,
-      "pub_win": 293371,
-      "pub_winrate": 50.3,
+      "pub_pick": 577582,
+      "pub_win": 290245,
+      "pub_winrate": 50.25,
       "pub_ban": 0,
-      "pick_share_pct": 2.022,
+      "pick_share_pct": 2.026,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
-      "pro_ban": 1,
+      "pro_ban": 0,
       "winrate_rank": 53,
       "pick_rank": 3,
       "pro_rank": null,
@@ -91,16 +91,16 @@
         "Nuker",
         "Initiator"
       ],
-      "pub_pick": 574210,
-      "pub_win": 283965,
-      "pub_winrate": 49.45,
+      "pub_pick": 567872,
+      "pub_win": 280585,
+      "pub_winrate": 49.41,
       "pub_ban": 0,
-      "pick_share_pct": 1.991,
+      "pick_share_pct": 1.992,
       "pro_pick": 1,
       "pro_win": 0,
       "pro_winrate": 0.0,
       "pro_ban": 1,
-      "winrate_rank": 70,
+      "winrate_rank": 72,
       "pick_rank": 4,
       "pro_rank": 89,
       "is_gap": false
@@ -116,18 +116,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 499039,
-      "pub_win": 254139,
-      "pub_winrate": 50.93,
+      "pub_pick": 493407,
+      "pub_win": 251214,
+      "pub_winrate": 50.91,
       "pub_ban": 0,
-      "pick_share_pct": 1.73,
-      "pro_pick": 29,
-      "pro_win": 15,
-      "pro_winrate": 51.72,
-      "pro_ban": 51,
-      "winrate_rank": 32,
+      "pick_share_pct": 1.731,
+      "pro_pick": 39,
+      "pro_win": 21,
+      "pro_winrate": 53.85,
+      "pro_ban": 67,
+      "winrate_rank": 34,
       "pick_rank": 5,
-      "pro_rank": 12,
+      "pro_rank": 9,
       "is_gap": false
     },
     {
@@ -141,18 +141,18 @@
         "Disabler",
         "Initiator"
       ],
-      "pub_pick": 484136,
-      "pub_win": 246759,
-      "pub_winrate": 50.97,
+      "pub_pick": 476636,
+      "pub_win": 243106,
+      "pub_winrate": 51.0,
       "pub_ban": 0,
-      "pick_share_pct": 1.678,
-      "pro_pick": 32,
-      "pro_win": 22,
-      "pro_winrate": 68.75,
-      "pro_ban": 72,
+      "pick_share_pct": 1.672,
+      "pro_pick": 30,
+      "pro_win": 23,
+      "pro_winrate": 76.67,
+      "pro_ban": 83,
       "winrate_rank": 30,
       "pick_rank": 6,
-      "pro_rank": 10,
+      "pro_rank": 14,
       "is_gap": false
     },
     {
@@ -167,16 +167,16 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 473488,
-      "pub_win": 239728,
-      "pub_winrate": 50.63,
+      "pub_pick": 470304,
+      "pub_win": 237758,
+      "pub_winrate": 50.55,
       "pub_ban": 0,
-      "pick_share_pct": 1.642,
-      "pro_pick": 69,
-      "pro_win": 27,
-      "pro_winrate": 39.13,
-      "pro_ban": 23,
-      "winrate_rank": 42,
+      "pick_share_pct": 1.65,
+      "pro_pick": 76,
+      "pro_win": 36,
+      "pro_winrate": 47.37,
+      "pro_ban": 21,
+      "winrate_rank": 47,
       "pick_rank": 7,
       "pro_rank": 1,
       "is_gap": false
@@ -190,18 +190,18 @@
         "Carry",
         "Escape"
       ],
-      "pub_pick": 462008,
-      "pub_win": 235151,
-      "pub_winrate": 50.9,
+      "pub_pick": 457999,
+      "pub_win": 232934,
+      "pub_winrate": 50.86,
       "pub_ban": 0,
-      "pick_share_pct": 1.602,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
+      "pick_share_pct": 1.606,
+      "pro_pick": 1,
+      "pro_win": 1,
+      "pro_winrate": 100.0,
       "pro_ban": 0,
-      "winrate_rank": 34,
+      "winrate_rank": 37,
       "pick_rank": 8,
-      "pro_rank": null,
+      "pro_rank": 93,
       "is_gap": false
     },
     {
@@ -214,18 +214,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 454738,
-      "pub_win": 219036,
-      "pub_winrate": 48.17,
+      "pub_pick": 447922,
+      "pub_win": 215340,
+      "pub_winrate": 48.08,
       "pub_ban": 0,
-      "pick_share_pct": 1.577,
+      "pick_share_pct": 1.571,
       "pro_pick": 30,
       "pro_win": 18,
       "pro_winrate": 60.0,
-      "pro_ban": 16,
-      "winrate_rank": 96,
+      "pro_ban": 17,
+      "winrate_rank": 101,
       "pick_rank": 9,
-      "pro_rank": 11,
+      "pro_rank": 13,
       "is_gap": false
     },
     {
@@ -239,18 +239,18 @@
         "Disabler",
         "Carry"
       ],
-      "pub_pick": 430940,
-      "pub_win": 214438,
-      "pub_winrate": 49.76,
+      "pub_pick": 428127,
+      "pub_win": 212969,
+      "pub_winrate": 49.74,
       "pub_ban": 0,
-      "pick_share_pct": 1.494,
-      "pro_pick": 5,
+      "pick_share_pct": 1.502,
+      "pro_pick": 4,
       "pro_win": 1,
-      "pro_winrate": 20.0,
+      "pro_winrate": 25.0,
       "pro_ban": 2,
       "winrate_rank": 64,
       "pick_rank": 10,
-      "pro_rank": 56,
+      "pro_rank": 67,
       "is_gap": false
     },
     {
@@ -265,18 +265,18 @@
         "Escape",
         "Pusher"
       ],
-      "pub_pick": 430574,
-      "pub_win": 212035,
-      "pub_winrate": 49.24,
+      "pub_pick": 427797,
+      "pub_win": 210374,
+      "pub_winrate": 49.18,
       "pub_ban": 0,
-      "pick_share_pct": 1.493,
-      "pro_pick": 16,
-      "pro_win": 9,
-      "pro_winrate": 56.25,
-      "pro_ban": 31,
-      "winrate_rank": 75,
+      "pick_share_pct": 1.5,
+      "pro_pick": 14,
+      "pro_win": 5,
+      "pro_winrate": 35.71,
+      "pro_ban": 34,
+      "winrate_rank": 78,
       "pick_rank": 11,
-      "pro_rank": 26,
+      "pro_rank": 36,
       "is_gap": false
     },
     {
@@ -289,15 +289,15 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 424984,
-      "pub_win": 220464,
-      "pub_winrate": 51.88,
+      "pub_pick": 421289,
+      "pub_win": 218312,
+      "pub_winrate": 51.82,
       "pub_ban": 0,
-      "pick_share_pct": 1.473,
-      "pro_pick": 41,
-      "pro_win": 19,
-      "pro_winrate": 46.34,
-      "pro_ban": 31,
+      "pick_share_pct": 1.478,
+      "pro_pick": 54,
+      "pro_win": 22,
+      "pro_winrate": 40.74,
+      "pro_ban": 30,
       "winrate_rank": 22,
       "pick_rank": 12,
       "pro_rank": 4,
@@ -315,16 +315,16 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 415829,
-      "pub_win": 217814,
-      "pub_winrate": 52.38,
+      "pub_pick": 415507,
+      "pub_win": 217261,
+      "pub_winrate": 52.29,
       "pub_ban": 0,
-      "pick_share_pct": 1.442,
+      "pick_share_pct": 1.457,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 18,
+      "winrate_rank": 19,
       "pick_rank": 13,
       "pro_rank": null,
       "is_gap": false
@@ -341,18 +341,18 @@
         "Durable",
         "Initiator"
       ],
-      "pub_pick": 409796,
-      "pub_win": 206930,
-      "pub_winrate": 50.5,
+      "pub_pick": 405514,
+      "pub_win": 204606,
+      "pub_winrate": 50.46,
       "pub_ban": 0,
-      "pick_share_pct": 1.421,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
+      "pick_share_pct": 1.422,
+      "pro_pick": 2,
+      "pro_win": 1,
+      "pro_winrate": 50.0,
       "pro_ban": 0,
-      "winrate_rank": 48,
+      "winrate_rank": 50,
       "pick_rank": 14,
-      "pro_rank": null,
+      "pro_rank": 83,
       "is_gap": false
     },
     {
@@ -365,16 +365,16 @@
         "Pusher",
         "Escape"
       ],
-      "pub_pick": 397972,
-      "pub_win": 201300,
-      "pub_winrate": 50.58,
+      "pub_pick": 395783,
+      "pub_win": 200071,
+      "pub_winrate": 50.55,
       "pub_ban": 0,
-      "pick_share_pct": 1.38,
+      "pick_share_pct": 1.388,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 44,
+      "winrate_rank": 46,
       "pick_rank": 15,
       "pro_rank": null,
       "is_gap": false
@@ -391,16 +391,16 @@
         "Nuker",
         "Initiator"
       ],
-      "pub_pick": 395030,
-      "pub_win": 210885,
-      "pub_winrate": 53.38,
+      "pub_pick": 391466,
+      "pub_win": 208536,
+      "pub_winrate": 53.27,
       "pub_ban": 0,
-      "pick_share_pct": 1.37,
+      "pick_share_pct": 1.373,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 7,
+      "winrate_rank": 8,
       "pick_rank": 16,
       "pro_rank": null,
       "is_gap": false
@@ -417,18 +417,18 @@
         "Disabler",
         "Initiator"
       ],
-      "pub_pick": 375998,
-      "pub_win": 204827,
-      "pub_winrate": 54.48,
+      "pub_pick": 374254,
+      "pub_win": 203621,
+      "pub_winrate": 54.41,
       "pub_ban": 0,
-      "pick_share_pct": 1.304,
-      "pro_pick": 1,
+      "pick_share_pct": 1.313,
+      "pro_pick": 0,
       "pro_win": 0,
-      "pro_winrate": 0.0,
+      "pro_winrate": null,
       "pro_ban": 0,
       "winrate_rank": 2,
       "pick_rank": 17,
-      "pro_rank": 92,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -441,18 +441,18 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 373890,
-      "pub_win": 179853,
-      "pub_winrate": 48.1,
+      "pub_pick": 368792,
+      "pub_win": 177437,
+      "pub_winrate": 48.11,
       "pub_ban": 0,
-      "pick_share_pct": 1.296,
-      "pro_pick": 15,
+      "pick_share_pct": 1.294,
+      "pro_pick": 14,
       "pro_win": 8,
-      "pro_winrate": 53.33,
-      "pro_ban": 48,
-      "winrate_rank": 101,
+      "pro_winrate": 57.14,
+      "pro_ban": 57,
+      "winrate_rank": 98,
       "pick_rank": 18,
-      "pro_rank": 27,
+      "pro_rank": 33,
       "is_gap": false
     },
     {
@@ -465,18 +465,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 370173,
-      "pub_win": 194425,
-      "pub_winrate": 52.52,
+      "pub_pick": 365488,
+      "pub_win": 192151,
+      "pub_winrate": 52.57,
       "pub_ban": 0,
-      "pick_share_pct": 1.283,
+      "pick_share_pct": 1.282,
       "pro_pick": 2,
       "pro_win": 1,
       "pro_winrate": 50.0,
       "pro_ban": 0,
       "winrate_rank": 13,
       "pick_rank": 19,
-      "pro_rank": 76,
+      "pro_rank": 80,
       "is_gap": false
     },
     {
@@ -491,18 +491,42 @@
         "Durable",
         "Escape"
       ],
-      "pub_pick": 359202,
-      "pub_win": 174166,
-      "pub_winrate": 48.49,
+      "pub_pick": 354910,
+      "pub_win": 171976,
+      "pub_winrate": 48.46,
       "pub_ban": 0,
       "pick_share_pct": 1.245,
       "pro_pick": 9,
-      "pro_win": 7,
-      "pro_winrate": 77.78,
-      "pro_ban": 3,
-      "winrate_rank": 87,
+      "pro_win": 6,
+      "pro_winrate": 66.67,
+      "pro_ban": 6,
+      "winrate_rank": 88,
       "pick_rank": 20,
-      "pro_rank": 45,
+      "pro_rank": 46,
+      "is_gap": false
+    },
+    {
+      "id": 6,
+      "name": "卓尔游侠",
+      "name_en": "Drow Ranger",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
+      "roles": [
+        "Carry",
+        "Disabler",
+        "Pusher"
+      ],
+      "pub_pick": 348060,
+      "pub_win": 167913,
+      "pub_winrate": 48.24,
+      "pub_ban": 0,
+      "pick_share_pct": 1.221,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 1,
+      "winrate_rank": 93,
+      "pick_rank": 21,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -516,67 +540,18 @@
         "Nuker",
         "Escape"
       ],
-      "pub_pick": 350815,
-      "pub_win": 175463,
-      "pub_winrate": 50.02,
+      "pub_pick": 347519,
+      "pub_win": 173528,
+      "pub_winrate": 49.93,
       "pub_ban": 0,
-      "pick_share_pct": 1.216,
-      "pro_pick": 52,
+      "pick_share_pct": 1.219,
+      "pro_pick": 55,
       "pro_win": 28,
-      "pro_winrate": 53.85,
-      "pro_ban": 55,
-      "winrate_rank": 57,
-      "pick_rank": 21,
-      "pro_rank": 2,
-      "is_gap": false
-    },
-    {
-      "id": 6,
-      "name": "卓尔游侠",
-      "name_en": "Drow Ranger",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
-      "roles": [
-        "Carry",
-        "Disabler",
-        "Pusher"
-      ],
-      "pub_pick": 349390,
-      "pub_win": 168410,
-      "pub_winrate": 48.2,
-      "pub_ban": 0,
-      "pick_share_pct": 1.211,
-      "pro_pick": 1,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 1,
-      "winrate_rank": 95,
+      "pro_winrate": 50.91,
+      "pro_ban": 64,
+      "winrate_rank": 58,
       "pick_rank": 22,
-      "pro_rank": 88,
-      "is_gap": false
-    },
-    {
-      "id": 93,
-      "name": "斯拉克",
-      "name_en": "Slark",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png",
-      "roles": [
-        "Carry",
-        "Escape",
-        "Disabler",
-        "Nuker"
-      ],
-      "pub_pick": 341377,
-      "pub_win": 170255,
-      "pub_winrate": 49.87,
-      "pub_ban": 0,
-      "pick_share_pct": 1.184,
-      "pro_pick": 9,
-      "pro_win": 3,
-      "pro_winrate": 33.33,
-      "pro_ban": 32,
-      "winrate_rank": 61,
-      "pick_rank": 23,
-      "pro_rank": 46,
+      "pro_rank": 3,
       "is_gap": false
     },
     {
@@ -591,18 +566,66 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 340779,
-      "pub_win": 175543,
-      "pub_winrate": 51.51,
+      "pub_pick": 338176,
+      "pub_win": 174006,
+      "pub_winrate": 51.45,
       "pub_ban": 0,
-      "pick_share_pct": 1.181,
-      "pro_pick": 8,
-      "pro_win": 2,
-      "pro_winrate": 25.0,
+      "pick_share_pct": 1.186,
+      "pro_pick": 12,
+      "pro_win": 5,
+      "pro_winrate": 41.67,
       "pro_ban": 13,
       "winrate_rank": 25,
+      "pick_rank": 23,
+      "pro_rank": 42,
+      "is_gap": false
+    },
+    {
+      "id": 93,
+      "name": "斯拉克",
+      "name_en": "Slark",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png",
+      "roles": [
+        "Carry",
+        "Escape",
+        "Disabler",
+        "Nuker"
+      ],
+      "pub_pick": 336525,
+      "pub_win": 167853,
+      "pub_winrate": 49.88,
+      "pub_ban": 0,
+      "pick_share_pct": 1.18,
+      "pro_pick": 7,
+      "pro_win": 1,
+      "pro_winrate": 14.29,
+      "pro_ban": 31,
+      "winrate_rank": 59,
       "pick_rank": 24,
-      "pro_rank": 48,
+      "pro_rank": 55,
+      "is_gap": false
+    },
+    {
+      "id": 22,
+      "name": "宙斯",
+      "name_en": "Zeus",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
+      "roles": [
+        "Nuker",
+        "Carry"
+      ],
+      "pub_pick": 322445,
+      "pub_win": 158270,
+      "pub_winrate": 49.08,
+      "pub_ban": 0,
+      "pick_share_pct": 1.131,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 0,
+      "winrate_rank": 79,
+      "pick_rank": 25,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -617,41 +640,18 @@
         "Nuker",
         "Escape"
       ],
-      "pub_pick": 324945,
-      "pub_win": 170409,
-      "pub_winrate": 52.44,
+      "pub_pick": 320422,
+      "pub_win": 168108,
+      "pub_winrate": 52.46,
       "pub_ban": 0,
-      "pick_share_pct": 1.127,
-      "pro_pick": 38,
-      "pro_win": 18,
-      "pro_winrate": 47.37,
-      "pro_ban": 56,
+      "pick_share_pct": 1.124,
+      "pro_pick": 42,
+      "pro_win": 20,
+      "pro_winrate": 47.62,
+      "pro_ban": 60,
       "winrate_rank": 15,
-      "pick_rank": 25,
-      "pro_rank": 6,
-      "is_gap": false
-    },
-    {
-      "id": 22,
-      "name": "宙斯",
-      "name_en": "Zeus",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png",
-      "roles": [
-        "Nuker",
-        "Carry"
-      ],
-      "pub_pick": 324533,
-      "pub_win": 159031,
-      "pub_winrate": 49.0,
-      "pub_ban": 0,
-      "pick_share_pct": 1.125,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
-      "pro_ban": 0,
-      "winrate_rank": 80,
       "pick_rank": 26,
-      "pro_rank": null,
+      "pro_rank": 6,
       "is_gap": false
     },
     {
@@ -665,18 +665,18 @@
         "Escape",
         "Disabler"
       ],
-      "pub_pick": 319508,
-      "pub_win": 162793,
-      "pub_winrate": 50.95,
+      "pub_pick": 318034,
+      "pub_win": 161971,
+      "pub_winrate": 50.93,
       "pub_ban": 0,
-      "pick_share_pct": 1.108,
+      "pick_share_pct": 1.115,
       "pro_pick": 3,
       "pro_win": 2,
       "pro_winrate": 66.67,
-      "pro_ban": 8,
+      "pro_ban": 10,
       "winrate_rank": 31,
       "pick_rank": 27,
-      "pro_rank": 71,
+      "pro_rank": 74,
       "is_gap": false
     },
     {
@@ -691,18 +691,18 @@
         "Initiator",
         "Nuker"
       ],
-      "pub_pick": 311891,
-      "pub_win": 165405,
-      "pub_winrate": 53.03,
+      "pub_pick": 307763,
+      "pub_win": 162975,
+      "pub_winrate": 52.95,
       "pub_ban": 0,
-      "pick_share_pct": 1.081,
-      "pro_pick": 0,
+      "pick_share_pct": 1.079,
+      "pro_pick": 1,
       "pro_win": 0,
-      "pro_winrate": null,
+      "pro_winrate": 0.0,
       "pro_ban": 0,
       "winrate_rank": 9,
       "pick_rank": 28,
-      "pro_rank": null,
+      "pro_rank": 97,
       "is_gap": false
     },
     {
@@ -715,18 +715,18 @@
         "Carry",
         "Durable"
       ],
-      "pub_pick": 308256,
-      "pub_win": 172102,
-      "pub_winrate": 55.83,
+      "pub_pick": 304366,
+      "pub_win": 170136,
+      "pub_winrate": 55.9,
       "pub_ban": 0,
-      "pick_share_pct": 1.069,
-      "pro_pick": 14,
+      "pick_share_pct": 1.068,
+      "pro_pick": 16,
       "pro_win": 6,
-      "pro_winrate": 42.86,
-      "pro_ban": 50,
+      "pro_winrate": 37.5,
+      "pro_ban": 54,
       "winrate_rank": 1,
       "pick_rank": 29,
-      "pro_rank": 32,
+      "pro_rank": 28,
       "is_gap": false
     },
     {
@@ -739,16 +739,16 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 306439,
-      "pub_win": 153604,
-      "pub_winrate": 50.13,
+      "pub_pick": 303165,
+      "pub_win": 151910,
+      "pub_winrate": 50.11,
       "pub_ban": 0,
-      "pick_share_pct": 1.062,
+      "pick_share_pct": 1.063,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 54,
+      "winrate_rank": 55,
       "pick_rank": 30,
       "pro_rank": null,
       "is_gap": false
@@ -764,18 +764,18 @@
         "Durable",
         "Disabler"
       ],
-      "pub_pick": 300599,
-      "pub_win": 144663,
-      "pub_winrate": 48.12,
+      "pub_pick": 299211,
+      "pub_win": 143948,
+      "pub_winrate": 48.11,
       "pub_ban": 0,
-      "pick_share_pct": 1.042,
+      "pick_share_pct": 1.049,
       "pro_pick": 1,
-      "pro_win": 1,
-      "pro_winrate": 100.0,
+      "pro_win": 0,
+      "pro_winrate": 0.0,
       "pro_ban": 1,
-      "winrate_rank": 100,
+      "winrate_rank": 99,
       "pick_rank": 31,
-      "pro_rank": 91,
+      "pro_rank": 92,
       "is_gap": false
     },
     {
@@ -787,18 +787,18 @@
         "Carry",
         "Nuker"
       ],
-      "pub_pick": 297055,
-      "pub_win": 140598,
-      "pub_winrate": 47.33,
+      "pub_pick": 294936,
+      "pub_win": 139624,
+      "pub_winrate": 47.34,
       "pub_ban": 0,
-      "pick_share_pct": 1.03,
-      "pro_pick": 2,
-      "pro_win": 1,
-      "pro_winrate": 50.0,
-      "pro_ban": 2,
+      "pick_share_pct": 1.034,
+      "pro_pick": 1,
+      "pro_win": 0,
+      "pro_winrate": 0.0,
+      "pro_ban": 0,
       "winrate_rank": 106,
       "pick_rank": 32,
-      "pro_rank": 78,
+      "pro_rank": 87,
       "is_gap": false
     },
     {
@@ -811,42 +811,18 @@
         "Nuker",
         "Pusher"
       ],
-      "pub_pick": 294248,
-      "pub_win": 143895,
-      "pub_winrate": 48.9,
+      "pub_pick": 284538,
+      "pub_win": 137925,
+      "pub_winrate": 48.47,
       "pub_ban": 0,
-      "pick_share_pct": 1.02,
-      "pro_pick": 13,
-      "pro_win": 4,
-      "pro_winrate": 30.77,
+      "pick_share_pct": 0.998,
+      "pro_pick": 11,
+      "pro_win": 3,
+      "pro_winrate": 27.27,
       "pro_ban": 10,
-      "winrate_rank": 82,
+      "winrate_rank": 87,
       "pick_rank": 33,
-      "pro_rank": 34,
-      "is_gap": false
-    },
-    {
-      "id": 32,
-      "name": "力丸",
-      "name_en": "Riki",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png",
-      "roles": [
-        "Carry",
-        "Escape",
-        "Disabler"
-      ],
-      "pub_pick": 290654,
-      "pub_win": 157490,
-      "pub_winrate": 54.18,
-      "pub_ban": 0,
-      "pick_share_pct": 1.008,
-      "pro_pick": 3,
-      "pro_win": 1,
-      "pro_winrate": 33.33,
-      "pro_ban": 7,
-      "winrate_rank": 4,
-      "pick_rank": 34,
-      "pro_rank": 69,
+      "pro_rank": 43,
       "is_gap": false
     },
     {
@@ -861,18 +837,42 @@
         "Escape",
         "Durable"
       ],
-      "pub_pick": 286257,
-      "pub_win": 144822,
-      "pub_winrate": 50.59,
+      "pub_pick": 284285,
+      "pub_win": 143738,
+      "pub_winrate": 50.56,
       "pub_ban": 0,
-      "pick_share_pct": 0.992,
+      "pick_share_pct": 0.997,
       "pro_pick": 4,
       "pro_win": 2,
       "pro_winrate": 50.0,
-      "pro_ban": 3,
-      "winrate_rank": 43,
+      "pro_ban": 6,
+      "winrate_rank": 45,
+      "pick_rank": 34,
+      "pro_rank": 69,
+      "is_gap": false
+    },
+    {
+      "id": 32,
+      "name": "力丸",
+      "name_en": "Riki",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png",
+      "roles": [
+        "Carry",
+        "Escape",
+        "Disabler"
+      ],
+      "pub_pick": 283905,
+      "pub_win": 153638,
+      "pub_winrate": 54.12,
+      "pub_ban": 0,
+      "pick_share_pct": 0.996,
+      "pro_pick": 1,
+      "pro_win": 1,
+      "pro_winrate": 100.0,
+      "pro_ban": 4,
+      "winrate_rank": 4,
       "pick_rank": 35,
-      "pro_rank": 63,
+      "pro_rank": 91,
       "is_gap": false
     },
     {
@@ -885,18 +885,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 282115,
-      "pub_win": 147598,
-      "pub_winrate": 52.32,
+      "pub_pick": 277128,
+      "pub_win": 144816,
+      "pub_winrate": 52.26,
       "pub_ban": 0,
-      "pick_share_pct": 0.978,
-      "pro_pick": 5,
+      "pick_share_pct": 0.972,
+      "pro_pick": 7,
       "pro_win": 2,
-      "pro_winrate": 40.0,
-      "pro_ban": 4,
-      "winrate_rank": 19,
+      "pro_winrate": 28.57,
+      "pro_ban": 3,
+      "winrate_rank": 20,
       "pick_rank": 36,
-      "pro_rank": 59,
+      "pro_rank": 52,
       "is_gap": false
     },
     {
@@ -909,18 +909,18 @@
         "Nuker",
         "Escape"
       ],
-      "pub_pick": 274377,
-      "pub_win": 134109,
-      "pub_winrate": 48.88,
+      "pub_pick": 271733,
+      "pub_win": 132566,
+      "pub_winrate": 48.79,
       "pub_ban": 0,
-      "pick_share_pct": 0.951,
-      "pro_pick": 11,
-      "pro_win": 1,
-      "pro_winrate": 9.09,
-      "pro_ban": 21,
-      "winrate_rank": 83,
+      "pick_share_pct": 0.953,
+      "pro_pick": 13,
+      "pro_win": 4,
+      "pro_winrate": 30.77,
+      "pro_ban": 26,
+      "winrate_rank": 82,
       "pick_rank": 37,
-      "pro_rank": 39,
+      "pro_rank": 40,
       "is_gap": false
     },
     {
@@ -936,18 +936,18 @@
         "Initiator",
         "Nuker"
       ],
-      "pub_pick": 267102,
-      "pub_win": 133793,
-      "pub_winrate": 50.09,
+      "pub_pick": 267947,
+      "pub_win": 134348,
+      "pub_winrate": 50.14,
       "pub_ban": 0,
-      "pick_share_pct": 0.926,
-      "pro_pick": 20,
-      "pro_win": 11,
-      "pro_winrate": 55.0,
-      "pro_ban": 27,
-      "winrate_rank": 55,
+      "pick_share_pct": 0.94,
+      "pro_pick": 21,
+      "pro_win": 13,
+      "pro_winrate": 61.9,
+      "pro_ban": 34,
+      "winrate_rank": 54,
       "pick_rank": 38,
-      "pro_rank": 21,
+      "pro_rank": 22,
       "is_gap": false
     },
     {
@@ -961,41 +961,18 @@
         "Pusher",
         "Nuker"
       ],
-      "pub_pick": 265116,
-      "pub_win": 134609,
-      "pub_winrate": 50.77,
+      "pub_pick": 260185,
+      "pub_win": 132803,
+      "pub_winrate": 51.04,
       "pub_ban": 0,
-      "pick_share_pct": 0.919,
+      "pick_share_pct": 0.913,
       "pro_pick": 4,
-      "pro_win": 2,
-      "pro_winrate": 50.0,
-      "pro_ban": 1,
-      "winrate_rank": 38,
-      "pick_rank": 39,
-      "pro_rank": 61,
-      "is_gap": false
-    },
-    {
-      "id": 31,
-      "name": "巫妖",
-      "name_en": "Lich",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
-      "roles": [
-        "Support",
-        "Nuker"
-      ],
-      "pub_pick": 261658,
-      "pub_win": 135930,
-      "pub_winrate": 51.95,
-      "pub_ban": 0,
-      "pick_share_pct": 0.907,
-      "pro_pick": 1,
       "pro_win": 1,
-      "pro_winrate": 100.0,
-      "pro_ban": 0,
-      "winrate_rank": 21,
-      "pick_rank": 40,
-      "pro_rank": 90,
+      "pro_winrate": 25.0,
+      "pro_ban": 1,
+      "winrate_rank": 29,
+      "pick_rank": 39,
+      "pro_rank": 68,
       "is_gap": false
     },
     {
@@ -1010,18 +987,18 @@
         "Nuker",
         "Carry"
       ],
-      "pub_pick": 260137,
-      "pub_win": 129909,
-      "pub_winrate": 49.94,
+      "pub_pick": 260044,
+      "pub_win": 129439,
+      "pub_winrate": 49.78,
       "pub_ban": 0,
-      "pick_share_pct": 0.902,
-      "pro_pick": 4,
+      "pick_share_pct": 0.912,
+      "pro_pick": 5,
       "pro_win": 4,
-      "pro_winrate": 100.0,
+      "pro_winrate": 80.0,
       "pro_ban": 3,
-      "winrate_rank": 59,
-      "pick_rank": 41,
-      "pro_rank": 62,
+      "winrate_rank": 61,
+      "pick_rank": 40,
+      "pro_rank": 64,
       "is_gap": false
     },
     {
@@ -1036,43 +1013,41 @@
         "Nuker",
         "Escape"
       ],
-      "pub_pick": 257267,
-      "pub_win": 134861,
-      "pub_winrate": 52.42,
+      "pub_pick": 258449,
+      "pub_win": 135348,
+      "pub_winrate": 52.37,
       "pub_ban": 0,
-      "pick_share_pct": 0.892,
+      "pick_share_pct": 0.906,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 16,
-      "pick_rank": 42,
+      "winrate_rank": 17,
+      "pick_rank": 41,
       "pro_rank": null,
       "is_gap": false
     },
     {
-      "id": 25,
-      "name": "莉娜",
-      "name_en": "Lina",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png",
+      "id": 31,
+      "name": "巫妖",
+      "name_en": "Lich",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png",
       "roles": [
         "Support",
-        "Carry",
-        "Nuker",
-        "Disabler"
+        "Nuker"
       ],
-      "pub_pick": 255792,
-      "pub_win": 116077,
-      "pub_winrate": 45.38,
+      "pub_pick": 257690,
+      "pub_win": 133960,
+      "pub_winrate": 51.98,
       "pub_ban": 0,
-      "pick_share_pct": 0.887,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
+      "pick_share_pct": 0.904,
+      "pro_pick": 1,
+      "pro_win": 1,
+      "pro_winrate": 100.0,
       "pro_ban": 0,
-      "winrate_rank": 124,
-      "pick_rank": 43,
-      "pro_rank": null,
+      "winrate_rank": 21,
+      "pick_rank": 42,
+      "pro_rank": 90,
       "is_gap": false
     },
     {
@@ -1086,18 +1061,43 @@
         "Initiator",
         "Nuker"
       ],
-      "pub_pick": 255593,
-      "pub_win": 127749,
+      "pub_pick": 257209,
+      "pub_win": 128561,
       "pub_winrate": 49.98,
       "pub_ban": 0,
-      "pick_share_pct": 0.886,
+      "pick_share_pct": 0.902,
       "pro_pick": 14,
       "pro_win": 8,
       "pro_winrate": 57.14,
-      "pro_ban": 5,
-      "winrate_rank": 58,
+      "pro_ban": 10,
+      "winrate_rank": 57,
+      "pick_rank": 43,
+      "pro_rank": 38,
+      "is_gap": false
+    },
+    {
+      "id": 25,
+      "name": "莉娜",
+      "name_en": "Lina",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png",
+      "roles": [
+        "Support",
+        "Carry",
+        "Nuker",
+        "Disabler"
+      ],
+      "pub_pick": 254627,
+      "pub_win": 115570,
+      "pub_winrate": 45.39,
+      "pub_ban": 0,
+      "pick_share_pct": 0.893,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 0,
+      "winrate_rank": 124,
       "pick_rank": 44,
-      "pro_rank": 31,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -1111,42 +1111,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 255164,
-      "pub_win": 127083,
-      "pub_winrate": 49.8,
+      "pub_pick": 252076,
+      "pub_win": 125448,
+      "pub_winrate": 49.77,
       "pub_ban": 0,
-      "pick_share_pct": 0.885,
+      "pick_share_pct": 0.884,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 1,
-      "winrate_rank": 63,
+      "winrate_rank": 62,
       "pick_rank": 45,
       "pro_rank": null,
-      "is_gap": false
-    },
-    {
-      "id": 70,
-      "name": "熊战士",
-      "name_en": "Ursa",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png",
-      "roles": [
-        "Carry",
-        "Durable",
-        "Disabler"
-      ],
-      "pub_pick": 247890,
-      "pub_win": 120790,
-      "pub_winrate": 48.73,
-      "pub_ban": 0,
-      "pick_share_pct": 0.859,
-      "pro_pick": 3,
-      "pro_win": 3,
-      "pro_winrate": 100.0,
-      "pro_ban": 5,
-      "winrate_rank": 84,
-      "pick_rank": 46,
-      "pro_rank": 72,
       "is_gap": false
     },
     {
@@ -1160,18 +1136,42 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 236645,
-      "pub_win": 120012,
-      "pub_winrate": 50.71,
+      "pub_pick": 248535,
+      "pub_win": 126108,
+      "pub_winrate": 50.74,
       "pub_ban": 0,
-      "pick_share_pct": 0.82,
-      "pro_pick": 47,
-      "pro_win": 29,
-      "pro_winrate": 61.7,
-      "pro_ban": 29,
+      "pick_share_pct": 0.872,
+      "pro_pick": 59,
+      "pro_win": 32,
+      "pro_winrate": 54.24,
+      "pro_ban": 36,
       "winrate_rank": 40,
+      "pick_rank": 46,
+      "pro_rank": 2,
+      "is_gap": false
+    },
+    {
+      "id": 70,
+      "name": "熊战士",
+      "name_en": "Ursa",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png",
+      "roles": [
+        "Carry",
+        "Durable",
+        "Disabler"
+      ],
+      "pub_pick": 247852,
+      "pub_win": 120887,
+      "pub_winrate": 48.77,
+      "pub_ban": 0,
+      "pick_share_pct": 0.869,
+      "pro_pick": 5,
+      "pro_win": 4,
+      "pro_winrate": 80.0,
+      "pro_ban": 6,
+      "winrate_rank": 83,
       "pick_rank": 47,
-      "pro_rank": 3,
+      "pro_rank": 65,
       "is_gap": false
     },
     {
@@ -1185,18 +1185,18 @@
         "Initiator",
         "Disabler"
       ],
-      "pub_pick": 234904,
-      "pub_win": 114348,
-      "pub_winrate": 48.68,
+      "pub_pick": 232285,
+      "pub_win": 112752,
+      "pub_winrate": 48.54,
       "pub_ban": 0,
-      "pick_share_pct": 0.814,
-      "pro_pick": 5,
-      "pro_win": 2,
-      "pro_winrate": 40.0,
-      "pro_ban": 32,
+      "pick_share_pct": 0.815,
+      "pro_pick": 7,
+      "pro_win": 4,
+      "pro_winrate": 57.14,
+      "pro_ban": 30,
       "winrate_rank": 85,
       "pick_rank": 48,
-      "pro_rank": 58,
+      "pro_rank": 50,
       "is_gap": false
     },
     {
@@ -1208,18 +1208,18 @@
         "Carry",
         "Escape"
       ],
-      "pub_pick": 233348,
-      "pub_win": 119056,
-      "pub_winrate": 51.02,
+      "pub_pick": 231082,
+      "pub_win": 117656,
+      "pub_winrate": 50.92,
       "pub_ban": 0,
-      "pick_share_pct": 0.809,
-      "pro_pick": 4,
-      "pro_win": 1,
-      "pro_winrate": 25.0,
+      "pick_share_pct": 0.811,
+      "pro_pick": 7,
+      "pro_win": 3,
+      "pro_winrate": 42.86,
       "pro_ban": 3,
-      "winrate_rank": 29,
+      "winrate_rank": 32,
       "pick_rank": 49,
-      "pro_rank": 64,
+      "pro_rank": 51,
       "is_gap": false
     },
     {
@@ -1231,19 +1231,450 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 232109,
-      "pub_win": 117370,
-      "pub_winrate": 50.57,
+      "pub_pick": 229181,
+      "pub_win": 115980,
+      "pub_winrate": 50.61,
       "pub_ban": 0,
-      "pick_share_pct": 0.805,
-      "pro_pick": 36,
-      "pro_win": 21,
-      "pro_winrate": 58.33,
-      "pro_ban": 13,
-      "winrate_rank": 46,
+      "pick_share_pct": 0.804,
+      "pro_pick": 42,
+      "pro_win": 26,
+      "pro_winrate": 61.9,
+      "pro_ban": 19,
+      "winrate_rank": 44,
       "pick_rank": 50,
-      "pro_rank": 8,
+      "pro_rank": 7,
       "is_gap": false
+    },
+    {
+      "id": 50,
+      "name": "戴泽",
+      "name_en": "Dazzle",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png",
+      "roles": [
+        "Support",
+        "Nuker",
+        "Disabler"
+      ],
+      "pub_pick": 226192,
+      "pub_win": 120865,
+      "pub_winrate": 53.43,
+      "pub_ban": 0,
+      "pick_share_pct": 0.793,
+      "pro_pick": 23,
+      "pro_win": 12,
+      "pro_winrate": 52.17,
+      "pro_ban": 39,
+      "winrate_rank": 6,
+      "pick_rank": 51,
+      "pro_rank": 21,
+      "is_gap": true,
+      "build_guide": {
+        "start_game_items": {
+          "label": "出门装",
+          "items": [
+            {
+              "id": 16,
+              "dname": "Iron Branch",
+              "cn": "树枝",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
+              "times": 201
+            },
+            {
+              "id": 218,
+              "dname": "Observer and Sentry Wards",
+              "cn": "真眼组合",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
+              "times": 109
+            },
+            {
+              "id": 44,
+              "dname": "Tango",
+              "cn": "吃树",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
+              "times": 93
+            },
+            {
+              "id": 1123,
+              "dname": "Blood Grenade",
+              "cn": "血雾手雷",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png",
+              "times": 93
+            },
+            {
+              "id": 188,
+              "dname": "Smoke of Deceit",
+              "cn": "诡计之雾",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png",
+              "times": 78
+            },
+            {
+              "id": 43,
+              "dname": "Sentry Ward",
+              "cn": "岗哨守卫",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png",
+              "times": 51
+            },
+            {
+              "id": 237,
+              "dname": "Faerie Fire",
+              "cn": "仙灵之火",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
+              "times": 48
+            },
+            {
+              "id": 216,
+              "dname": "Enchanted Mango",
+              "cn": "芒果",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
+              "times": 30
+            },
+            {
+              "id": 42,
+              "dname": "Observer Ward",
+              "cn": "守卫(眼)",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png",
+              "times": 7
+            },
+            {
+              "id": 40,
+              "dname": "Dust of Appearance",
+              "cn": "显影之尘",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png",
+              "times": 5
+            },
+            {
+              "id": 38,
+              "dname": "Clarity",
+              "cn": "小蓝",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/clarity.png",
+              "times": 1
+            }
+          ]
+        },
+        "early_game_items": {
+          "label": "前期",
+          "items": [
+            {
+              "id": 1942,
+              "dname": "Bloodslinger",
+              "cn": "Bloodslinger",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodslinger.png",
+              "times": 16
+            },
+            {
+              "id": 63,
+              "dname": "Power Treads",
+              "cn": "假腿",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/power_treads.png",
+              "times": 4
+            },
+            {
+              "id": 75,
+              "dname": "Wraith Band",
+              "cn": "系带",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wraith_band.png",
+              "times": 3
+            },
+            {
+              "id": 77,
+              "dname": "Null Talisman",
+              "cn": "空灵挂件",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
+              "times": 3
+            },
+            {
+              "id": 180,
+              "dname": "Arcane Boots",
+              "cn": "秘法鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
+              "times": 2
+            }
+          ]
+        },
+        "mid_game_items": {
+          "label": "中期",
+          "items": [
+            {
+              "id": 269,
+              "dname": "Holy Locket",
+              "cn": "Holy Locket",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png",
+              "times": 68
+            },
+            {
+              "id": 180,
+              "dname": "Arcane Boots",
+              "cn": "秘法鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
+              "times": 22
+            },
+            {
+              "id": 609,
+              "dname": "Aghanim's Shard",
+              "cn": "魔晶",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png",
+              "times": 7
+            },
+            {
+              "id": 254,
+              "dname": "Glimmer Cape",
+              "cn": "微光",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
+              "times": 6
+            },
+            {
+              "id": 60,
+              "dname": "Point Booster",
+              "cn": "精气之球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
+              "times": 4
+            },
+            {
+              "id": 108,
+              "dname": "Aghanim's Scepter",
+              "cn": "神杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
+              "times": 4
+            },
+            {
+              "id": 61,
+              "dname": "Vitality Booster",
+              "cn": "活力之球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
+              "times": 2
+            },
+            {
+              "id": 102,
+              "dname": "Force Staff",
+              "cn": "推推",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
+              "times": 1
+            },
+            {
+              "id": 170,
+              "dname": "Yasha",
+              "cn": "夜叉",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
+              "times": 1
+            },
+            {
+              "id": 1128,
+              "dname": "Pavise",
+              "cn": "大盾",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png",
+              "times": 1
+            }
+          ]
+        },
+        "late_game_items": {
+          "label": "后期",
+          "items": [
+            {
+              "id": 269,
+              "dname": "Holy Locket",
+              "cn": "Holy Locket",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png",
+              "times": 14
+            },
+            {
+              "id": 256,
+              "dname": "Aeon Disk",
+              "cn": "盘子",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
+              "times": 11
+            },
+            {
+              "id": 102,
+              "dname": "Force Staff",
+              "cn": "推推",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
+              "times": 10
+            },
+            {
+              "id": 254,
+              "dname": "Glimmer Cape",
+              "cn": "微光",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
+              "times": 9
+            },
+            {
+              "id": 81,
+              "dname": "Vladmir's Offering",
+              "cn": "祭品",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vladmir.png",
+              "times": 6
+            },
+            {
+              "id": 129,
+              "dname": "Soul Booster",
+              "cn": "灵魂之靴",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png",
+              "times": 6
+            },
+            {
+              "id": 231,
+              "dname": "Guardian Greaves",
+              "cn": "卫士大鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/guardian_greaves.png",
+              "times": 5
+            },
+            {
+              "id": 232,
+              "dname": "Aether Lens",
+              "cn": "虚灵法杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
+              "times": 5
+            },
+            {
+              "id": 235,
+              "dname": "Octarine Core",
+              "cn": "玲珑心",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
+              "times": 5
+            },
+            {
+              "id": 1854,
+              "dname": "Consecrated Wraps",
+              "cn": "圣裹布",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
+              "times": 5
+            },
+            {
+              "id": 229,
+              "dname": "Solar Crest",
+              "cn": "凝霜",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
+              "times": 4
+            },
+            {
+              "id": 48,
+              "dname": "Boots of Travel",
+              "cn": "飞鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
+              "times": 3
+            },
+            {
+              "id": 100,
+              "dname": "Eul's Scepter of Divinity",
+              "cn": "风杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png",
+              "times": 3
+            },
+            {
+              "id": 147,
+              "dname": "Manta Style",
+              "cn": "分身斧",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/manta.png",
+              "times": 3
+            },
+            {
+              "id": 55,
+              "dname": "Hyperstone",
+              "cn": "振魂石",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
+              "times": 2
+            },
+            {
+              "id": 112,
+              "dname": "Assault Cuirass",
+              "cn": "强袭",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/assault.png",
+              "times": 2
+            },
+            {
+              "id": 149,
+              "dname": "Crystalys",
+              "cn": "水晶剑",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/lesser_crit.png",
+              "times": 2
+            },
+            {
+              "id": 170,
+              "dname": "Yasha",
+              "cn": "夜叉",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
+              "times": 2
+            },
+            {
+              "id": 1944,
+              "dname": "Ristul's Devotion",
+              "cn": "Ristul's Devotion",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png",
+              "times": 2
+            },
+            {
+              "id": 24,
+              "dname": "Ultimate Orb",
+              "cn": "极限法球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
+              "times": 1
+            },
+            {
+              "id": 51,
+              "dname": "Demon Edge",
+              "cn": "恶魔刀锋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demon_edge.png",
+              "times": 1
+            },
+            {
+              "id": 53,
+              "dname": "Reaver",
+              "cn": "掠夺者",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/reaver.png",
+              "times": 1
+            },
+            {
+              "id": 123,
+              "dname": "Linken's Sphere",
+              "cn": "林肯",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sphere.png",
+              "times": 1
+            },
+            {
+              "id": 141,
+              "dname": "Daedalus",
+              "cn": "大炮",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/greater_crit.png",
+              "times": 1
+            },
+            {
+              "id": 210,
+              "dname": "Heaven's Halberd",
+              "cn": "天堂",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/heavens_halberd.png",
+              "times": 1
+            },
+            {
+              "id": 236,
+              "dname": "Dragon Lance",
+              "cn": "魔龙枪",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
+              "times": 1
+            },
+            {
+              "id": 1107,
+              "dname": "Phylactery",
+              "cn": "护符",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/phylactery.png",
+              "times": 1
+            },
+            {
+              "id": 1856,
+              "dname": "Crella's Crozier",
+              "cn": "克蕾拉的权杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/crellas_crozier.png",
+              "times": 1
+            },
+            {
+              "id": 1955,
+              "dname": "Caduceus",
+              "cn": "Caduceus",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/caduceus.png",
+              "times": 1
+            }
+          ]
+        }
+      }
     },
     {
       "id": 67,
@@ -1255,17 +1686,17 @@
         "Durable",
         "Escape"
       ],
-      "pub_pick": 229975,
-      "pub_win": 123734,
-      "pub_winrate": 53.8,
+      "pub_pick": 225939,
+      "pub_win": 121608,
+      "pub_winrate": 53.82,
       "pub_ban": 0,
-      "pick_share_pct": 0.797,
+      "pick_share_pct": 0.792,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
       "winrate_rank": 5,
-      "pick_rank": 51,
+      "pick_rank": 52,
       "pro_rank": null,
       "is_gap": true,
       "build_guide": {
@@ -1712,456 +2143,30 @@
       }
     },
     {
-      "id": 50,
-      "name": "戴泽",
-      "name_en": "Dazzle",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png",
+      "id": 60,
+      "name": "暗夜魔王",
+      "name_en": "Night Stalker",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/night_stalker.png",
       "roles": [
-        "Support",
-        "Nuker",
-        "Disabler"
+        "Carry",
+        "Initiator",
+        "Durable",
+        "Disabler",
+        "Nuker"
       ],
-      "pub_pick": 228502,
-      "pub_win": 122108,
-      "pub_winrate": 53.44,
+      "pub_pick": 223167,
+      "pub_win": 114674,
+      "pub_winrate": 51.38,
       "pub_ban": 0,
-      "pick_share_pct": 0.792,
-      "pro_pick": 25,
-      "pro_win": 13,
-      "pro_winrate": 52.0,
-      "pro_ban": 32,
-      "winrate_rank": 6,
-      "pick_rank": 52,
-      "pro_rank": 16,
-      "is_gap": true,
-      "build_guide": {
-        "start_game_items": {
-          "label": "出门装",
-          "items": [
-            {
-              "id": 16,
-              "dname": "Iron Branch",
-              "cn": "树枝",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 204
-            },
-            {
-              "id": 218,
-              "dname": "Observer and Sentry Wards",
-              "cn": "真眼组合",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
-              "times": 104
-            },
-            {
-              "id": 44,
-              "dname": "Tango",
-              "cn": "吃树",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
-              "times": 93
-            },
-            {
-              "id": 1123,
-              "dname": "Blood Grenade",
-              "cn": "血雾手雷",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png",
-              "times": 93
-            },
-            {
-              "id": 188,
-              "dname": "Smoke of Deceit",
-              "cn": "诡计之雾",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png",
-              "times": 78
-            },
-            {
-              "id": 43,
-              "dname": "Sentry Ward",
-              "cn": "岗哨守卫",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png",
-              "times": 52
-            },
-            {
-              "id": 237,
-              "dname": "Faerie Fire",
-              "cn": "仙灵之火",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 48
-            },
-            {
-              "id": 216,
-              "dname": "Enchanted Mango",
-              "cn": "芒果",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
-              "times": 29
-            },
-            {
-              "id": 42,
-              "dname": "Observer Ward",
-              "cn": "守卫(眼)",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png",
-              "times": 6
-            },
-            {
-              "id": 40,
-              "dname": "Dust of Appearance",
-              "cn": "显影之尘",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png",
-              "times": 4
-            },
-            {
-              "id": 38,
-              "dname": "Clarity",
-              "cn": "小蓝",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/clarity.png",
-              "times": 1
-            }
-          ]
-        },
-        "early_game_items": {
-          "label": "前期",
-          "items": [
-            {
-              "id": 1942,
-              "dname": "Bloodslinger",
-              "cn": "Bloodslinger",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodslinger.png",
-              "times": 16
-            },
-            {
-              "id": 63,
-              "dname": "Power Treads",
-              "cn": "假腿",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/power_treads.png",
-              "times": 4
-            },
-            {
-              "id": 75,
-              "dname": "Wraith Band",
-              "cn": "系带",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wraith_band.png",
-              "times": 3
-            },
-            {
-              "id": 77,
-              "dname": "Null Talisman",
-              "cn": "空灵挂件",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
-              "times": 3
-            },
-            {
-              "id": 180,
-              "dname": "Arcane Boots",
-              "cn": "秘法鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 2
-            }
-          ]
-        },
-        "mid_game_items": {
-          "label": "中期",
-          "items": [
-            {
-              "id": 269,
-              "dname": "Holy Locket",
-              "cn": "Holy Locket",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png",
-              "times": 68
-            },
-            {
-              "id": 180,
-              "dname": "Arcane Boots",
-              "cn": "秘法鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 21
-            },
-            {
-              "id": 609,
-              "dname": "Aghanim's Shard",
-              "cn": "魔晶",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png",
-              "times": 7
-            },
-            {
-              "id": 254,
-              "dname": "Glimmer Cape",
-              "cn": "微光",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
-              "times": 6
-            },
-            {
-              "id": 60,
-              "dname": "Point Booster",
-              "cn": "精气之球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
-              "times": 4
-            },
-            {
-              "id": 108,
-              "dname": "Aghanim's Scepter",
-              "cn": "神杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 4
-            },
-            {
-              "id": 61,
-              "dname": "Vitality Booster",
-              "cn": "活力之球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
-              "times": 1
-            },
-            {
-              "id": 79,
-              "dname": "Mekansm",
-              "cn": "梅肯",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mekansm.png",
-              "times": 1
-            },
-            {
-              "id": 102,
-              "dname": "Force Staff",
-              "cn": "推推",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
-              "times": 1
-            },
-            {
-              "id": 170,
-              "dname": "Yasha",
-              "cn": "夜叉",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
-              "times": 1
-            },
-            {
-              "id": 1128,
-              "dname": "Pavise",
-              "cn": "大盾",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png",
-              "times": 1
-            }
-          ]
-        },
-        "late_game_items": {
-          "label": "后期",
-          "items": [
-            {
-              "id": 269,
-              "dname": "Holy Locket",
-              "cn": "Holy Locket",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png",
-              "times": 14
-            },
-            {
-              "id": 256,
-              "dname": "Aeon Disk",
-              "cn": "盘子",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
-              "times": 13
-            },
-            {
-              "id": 102,
-              "dname": "Force Staff",
-              "cn": "推推",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
-              "times": 11
-            },
-            {
-              "id": 254,
-              "dname": "Glimmer Cape",
-              "cn": "微光",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
-              "times": 10
-            },
-            {
-              "id": 81,
-              "dname": "Vladmir's Offering",
-              "cn": "祭品",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vladmir.png",
-              "times": 6
-            },
-            {
-              "id": 129,
-              "dname": "Soul Booster",
-              "cn": "灵魂之靴",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png",
-              "times": 6
-            },
-            {
-              "id": 232,
-              "dname": "Aether Lens",
-              "cn": "虚灵法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
-              "times": 5
-            },
-            {
-              "id": 235,
-              "dname": "Octarine Core",
-              "cn": "玲珑心",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
-              "times": 5
-            },
-            {
-              "id": 229,
-              "dname": "Solar Crest",
-              "cn": "凝霜",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
-              "times": 4
-            },
-            {
-              "id": 231,
-              "dname": "Guardian Greaves",
-              "cn": "卫士大鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/guardian_greaves.png",
-              "times": 4
-            },
-            {
-              "id": 48,
-              "dname": "Boots of Travel",
-              "cn": "飞鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
-              "times": 3
-            },
-            {
-              "id": 100,
-              "dname": "Eul's Scepter of Divinity",
-              "cn": "风杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png",
-              "times": 3
-            },
-            {
-              "id": 147,
-              "dname": "Manta Style",
-              "cn": "分身斧",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/manta.png",
-              "times": 3
-            },
-            {
-              "id": 1854,
-              "dname": "Consecrated Wraps",
-              "cn": "圣裹布",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
-              "times": 3
-            },
-            {
-              "id": 55,
-              "dname": "Hyperstone",
-              "cn": "振魂石",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
-              "times": 2
-            },
-            {
-              "id": 112,
-              "dname": "Assault Cuirass",
-              "cn": "强袭",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/assault.png",
-              "times": 2
-            },
-            {
-              "id": 149,
-              "dname": "Crystalys",
-              "cn": "水晶剑",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/lesser_crit.png",
-              "times": 2
-            },
-            {
-              "id": 170,
-              "dname": "Yasha",
-              "cn": "夜叉",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
-              "times": 2
-            },
-            {
-              "id": 1944,
-              "dname": "Ristul's Devotion",
-              "cn": "Ristul's Devotion",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png",
-              "times": 2
-            },
-            {
-              "id": 24,
-              "dname": "Ultimate Orb",
-              "cn": "极限法球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
-              "times": 1
-            },
-            {
-              "id": 51,
-              "dname": "Demon Edge",
-              "cn": "恶魔刀锋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demon_edge.png",
-              "times": 1
-            },
-            {
-              "id": 53,
-              "dname": "Reaver",
-              "cn": "掠夺者",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/reaver.png",
-              "times": 1
-            },
-            {
-              "id": 58,
-              "dname": "Mystic Staff",
-              "cn": "神秘法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
-              "times": 1
-            },
-            {
-              "id": 96,
-              "dname": "Scythe of Vyse",
-              "cn": "羊刀",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
-              "times": 1
-            },
-            {
-              "id": 123,
-              "dname": "Linken's Sphere",
-              "cn": "林肯",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sphere.png",
-              "times": 1
-            },
-            {
-              "id": 141,
-              "dname": "Daedalus",
-              "cn": "大炮",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/greater_crit.png",
-              "times": 1
-            },
-            {
-              "id": 210,
-              "dname": "Heaven's Halberd",
-              "cn": "天堂",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/heavens_halberd.png",
-              "times": 1
-            },
-            {
-              "id": 236,
-              "dname": "Dragon Lance",
-              "cn": "魔龙枪",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
-              "times": 1
-            },
-            {
-              "id": 1107,
-              "dname": "Phylactery",
-              "cn": "护符",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/phylactery.png",
-              "times": 1
-            },
-            {
-              "id": 1856,
-              "dname": "Crella's Crozier",
-              "cn": "克蕾拉的权杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/crellas_crozier.png",
-              "times": 1
-            },
-            {
-              "id": 1955,
-              "dname": "Caduceus",
-              "cn": "Caduceus",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/caduceus.png",
-              "times": 1
-            }
-          ]
-        }
-      }
+      "pick_share_pct": 0.783,
+      "pro_pick": 3,
+      "pro_win": 1,
+      "pro_winrate": 33.33,
+      "pro_ban": 3,
+      "winrate_rank": 26,
+      "pick_rank": 53,
+      "pro_rank": 75,
+      "is_gap": false
     },
     {
       "id": 40,
@@ -2175,18 +2180,18 @@
         "Pusher",
         "Disabler"
       ],
-      "pub_pick": 225784,
-      "pub_win": 109393,
-      "pub_winrate": 48.45,
+      "pub_pick": 222472,
+      "pub_win": 107961,
+      "pub_winrate": 48.53,
       "pub_ban": 0,
-      "pick_share_pct": 0.783,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
+      "pick_share_pct": 0.78,
+      "pro_pick": 2,
+      "pro_win": 2,
+      "pro_winrate": 100.0,
       "pro_ban": 0,
-      "winrate_rank": 88,
-      "pick_rank": 53,
-      "pro_rank": null,
+      "winrate_rank": 86,
+      "pick_rank": 54,
+      "pro_rank": 81,
       "is_gap": false
     },
     {
@@ -2200,70 +2205,18 @@
         "Escape",
         "Disabler"
       ],
-      "pub_pick": 221443,
-      "pub_win": 103581,
-      "pub_winrate": 46.78,
+      "pub_pick": 219067,
+      "pub_win": 102279,
+      "pub_winrate": 46.69,
       "pub_ban": 0,
       "pick_share_pct": 0.768,
-      "pro_pick": 15,
-      "pro_win": 9,
-      "pro_winrate": 60.0,
-      "pro_ban": 1,
-      "winrate_rank": 113,
-      "pick_rank": 54,
-      "pro_rank": 29,
-      "is_gap": false
-    },
-    {
-      "id": 60,
-      "name": "暗夜魔王",
-      "name_en": "Night Stalker",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/night_stalker.png",
-      "roles": [
-        "Carry",
-        "Initiator",
-        "Durable",
-        "Disabler",
-        "Nuker"
-      ],
-      "pub_pick": 221207,
-      "pub_win": 113495,
-      "pub_winrate": 51.31,
-      "pub_ban": 0,
-      "pick_share_pct": 0.767,
-      "pro_pick": 2,
-      "pro_win": 1,
-      "pro_winrate": 50.0,
-      "pro_ban": 1,
-      "winrate_rank": 27,
+      "pro_pick": 18,
+      "pro_win": 8,
+      "pro_winrate": 44.44,
+      "pro_ban": 0,
+      "winrate_rank": 114,
       "pick_rank": 55,
-      "pro_rank": 81,
-      "is_gap": false
-    },
-    {
-      "id": 9,
-      "name": "米拉娜",
-      "name_en": "Mirana",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
-      "roles": [
-        "Carry",
-        "Support",
-        "Escape",
-        "Nuker",
-        "Disabler"
-      ],
-      "pub_pick": 217765,
-      "pub_win": 110449,
-      "pub_winrate": 50.72,
-      "pub_ban": 0,
-      "pick_share_pct": 0.755,
-      "pro_pick": 2,
-      "pro_win": 2,
-      "pro_winrate": 100.0,
-      "pro_ban": 1,
-      "winrate_rank": 39,
-      "pick_rank": 56,
-      "pro_rank": 77,
+      "pro_rank": 27,
       "is_gap": false
     },
     {
@@ -2278,18 +2231,44 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 216727,
-      "pub_win": 109362,
-      "pub_winrate": 50.46,
+      "pub_pick": 218974,
+      "pub_win": 110604,
+      "pub_winrate": 50.51,
       "pub_ban": 0,
-      "pick_share_pct": 0.751,
+      "pick_share_pct": 0.768,
       "pro_pick": 5,
       "pro_win": 2,
       "pro_winrate": 40.0,
       "pro_ban": 2,
-      "winrate_rank": 50,
+      "winrate_rank": 49,
+      "pick_rank": 56,
+      "pro_rank": 63,
+      "is_gap": false
+    },
+    {
+      "id": 9,
+      "name": "米拉娜",
+      "name_en": "Mirana",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
+      "roles": [
+        "Carry",
+        "Support",
+        "Escape",
+        "Nuker",
+        "Disabler"
+      ],
+      "pub_pick": 215648,
+      "pub_win": 109142,
+      "pub_winrate": 50.61,
+      "pub_ban": 0,
+      "pick_share_pct": 0.756,
+      "pro_pick": 1,
+      "pro_win": 1,
+      "pro_winrate": 100.0,
+      "pro_ban": 1,
+      "winrate_rank": 43,
       "pick_rank": 57,
-      "pro_rank": 57,
+      "pro_rank": 86,
       "is_gap": false
     },
     {
@@ -2303,18 +2282,18 @@
         "Escape",
         "Disabler"
       ],
-      "pub_pick": 213573,
-      "pub_win": 102871,
-      "pub_winrate": 48.17,
+      "pub_pick": 214814,
+      "pub_win": 103625,
+      "pub_winrate": 48.24,
       "pub_ban": 0,
-      "pick_share_pct": 0.74,
-      "pro_pick": 25,
-      "pro_win": 13,
-      "pro_winrate": 52.0,
-      "pro_ban": 2,
-      "winrate_rank": 97,
+      "pick_share_pct": 0.753,
+      "pro_pick": 30,
+      "pro_win": 15,
+      "pro_winrate": 50.0,
+      "pro_ban": 6,
+      "winrate_rank": 94,
       "pick_rank": 58,
-      "pro_rank": 17,
+      "pro_rank": 15,
       "is_gap": false
     },
     {
@@ -2328,18 +2307,18 @@
         "Nuker",
         "Initiator"
       ],
-      "pub_pick": 211346,
-      "pub_win": 109423,
+      "pub_pick": 209937,
+      "pub_win": 108694,
       "pub_winrate": 51.77,
       "pub_ban": 0,
-      "pick_share_pct": 0.733,
-      "pro_pick": 2,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 0,
-      "winrate_rank": 24,
+      "pick_share_pct": 0.736,
+      "pro_pick": 7,
+      "pro_win": 4,
+      "pro_winrate": 57.14,
+      "pro_ban": 1,
+      "winrate_rank": 23,
       "pick_rank": 59,
-      "pro_rank": 84,
+      "pro_rank": 54,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -2350,7 +2329,7 @@
               "dname": "Iron Branch",
               "cn": "树枝",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 163
+              "times": 164
             },
             {
               "id": 44,
@@ -2371,35 +2350,35 @@
               "dname": "Observer and Sentry Wards",
               "cn": "真眼组合",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
-              "times": 88
+              "times": 90
             },
             {
               "id": 188,
               "dname": "Smoke of Deceit",
               "cn": "诡计之雾",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png",
-              "times": 75
+              "times": 76
             },
             {
               "id": 237,
               "dname": "Faerie Fire",
               "cn": "仙灵之火",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 66
+              "times": 63
             },
             {
               "id": 43,
               "dname": "Sentry Ward",
               "cn": "岗哨守卫",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png",
-              "times": 63
+              "times": 60
             },
             {
               "id": 216,
               "dname": "Enchanted Mango",
               "cn": "芒果",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
-              "times": 46
+              "times": 47
             },
             {
               "id": 38,
@@ -2416,17 +2395,17 @@
               "times": 3
             },
             {
-              "id": 39,
-              "dname": "Healing Salve",
-              "cn": "治疗药膏",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/flask.png",
-              "times": 2
-            },
-            {
               "id": 40,
               "dname": "Dust of Appearance",
               "cn": "显影之尘",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png",
+              "times": 2
+            },
+            {
+              "id": 39,
+              "dname": "Healing Salve",
+              "cn": "治疗药膏",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/flask.png",
               "times": 1
             }
           ]
@@ -2479,14 +2458,14 @@
               "dname": "Arcane Boots",
               "cn": "秘法鞋",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 53
+              "times": 52
             },
             {
               "id": 1128,
               "dname": "Pavise",
               "cn": "大盾",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png",
-              "times": 9
+              "times": 10
             },
             {
               "id": 254,
@@ -2554,14 +2533,14 @@
               "dname": "Aghanim's Scepter",
               "cn": "神杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 47
+              "times": 48
             },
             {
               "id": 254,
               "dname": "Glimmer Cape",
               "cn": "微光",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
-              "times": 7
+              "times": 6
             },
             {
               "id": 100,
@@ -2571,13 +2550,6 @@
               "times": 5
             },
             {
-              "id": 102,
-              "dname": "Force Staff",
-              "cn": "推推",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
-              "times": 4
-            },
-            {
               "id": 81,
               "dname": "Vladmir's Offering",
               "cn": "祭品",
@@ -2585,17 +2557,17 @@
               "times": 3
             },
             {
+              "id": 102,
+              "dname": "Force Staff",
+              "cn": "推推",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
+              "times": 3
+            },
+            {
               "id": 152,
               "dname": "Shadow Blade",
               "cn": "隐刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/invis_sword.png",
-              "times": 3
-            },
-            {
-              "id": 256,
-              "dname": "Aeon Disk",
-              "cn": "盘子",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
               "times": 3
             },
             {
@@ -2610,6 +2582,13 @@
               "dname": "Solar Crest",
               "cn": "凝霜",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
+              "times": 2
+            },
+            {
+              "id": 256,
+              "dname": "Aeon Disk",
+              "cn": "盘子",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
               "times": 2
             },
             {
@@ -2648,18 +2627,18 @@
         "Pusher",
         "Disabler"
       ],
-      "pub_pick": 202181,
-      "pub_win": 99915,
-      "pub_winrate": 49.42,
+      "pub_pick": 199687,
+      "pub_win": 98646,
+      "pub_winrate": 49.4,
       "pub_ban": 0,
-      "pick_share_pct": 0.701,
-      "pro_pick": 4,
+      "pick_share_pct": 0.7,
+      "pro_pick": 3,
       "pro_win": 2,
-      "pro_winrate": 50.0,
+      "pro_winrate": 66.67,
       "pro_ban": 1,
-      "winrate_rank": 72,
+      "winrate_rank": 73,
       "pick_rank": 60,
-      "pro_rank": 65,
+      "pro_rank": 76,
       "is_gap": false
     },
     {
@@ -2673,18 +2652,18 @@
         "Initiator",
         "Escape"
       ],
-      "pub_pick": 200142,
-      "pub_win": 106049,
-      "pub_winrate": 52.99,
+      "pub_pick": 198735,
+      "pub_win": 105197,
+      "pub_winrate": 52.93,
       "pub_ban": 0,
-      "pick_share_pct": 0.694,
-      "pro_pick": 14,
+      "pick_share_pct": 0.697,
+      "pro_pick": 15,
       "pro_win": 7,
-      "pro_winrate": 50.0,
-      "pro_ban": 3,
+      "pro_winrate": 46.67,
+      "pro_ban": 7,
       "winrate_rank": 10,
       "pick_rank": 61,
-      "pro_rank": 30,
+      "pro_rank": 31,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -2695,14 +2674,14 @@
               "dname": "Tango",
               "cn": "吃树",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
-              "times": 96
+              "times": 98
             },
             {
               "id": 16,
               "dname": "Iron Branch",
               "cn": "树枝",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 91
+              "times": 92
             },
             {
               "id": 43,
@@ -2716,14 +2695,14 @@
               "dname": "Blood Grenade",
               "cn": "血雾手雷",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png",
-              "times": 68
+              "times": 67
             },
             {
               "id": 218,
               "dname": "Observer and Sentry Wards",
               "cn": "真眼组合",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
-              "times": 60
+              "times": 58
             },
             {
               "id": 237,
@@ -2763,7 +2742,7 @@
               "dname": "Tranquil Boots",
               "cn": "草鞋",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tranquil_boots.png",
-              "times": 24
+              "times": 25
             },
             {
               "id": 92,
@@ -2773,17 +2752,17 @@
               "times": 9
             },
             {
-              "id": 180,
-              "dname": "Arcane Boots",
-              "cn": "秘法鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 5
-            },
-            {
               "id": 77,
               "dname": "Null Talisman",
               "cn": "空灵挂件",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
+              "times": 4
+            },
+            {
+              "id": 180,
+              "dname": "Arcane Boots",
+              "cn": "秘法鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
               "times": 4
             },
             {
@@ -2838,21 +2817,21 @@
               "dname": "Vitality Booster",
               "cn": "活力之球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
-              "times": 45
+              "times": 47
             },
             {
               "id": 1854,
               "dname": "Consecrated Wraps",
               "cn": "圣裹布",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
-              "times": 32
+              "times": 34
             },
             {
               "id": 1852,
               "dname": "Essence Distiller",
               "cn": "精华蒸馏器",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/essence_distiller.png",
-              "times": 27
+              "times": 26
             },
             {
               "id": 609,
@@ -2866,7 +2845,7 @@
               "dname": "Point Booster",
               "cn": "精气之球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
-              "times": 8
+              "times": 7
             },
             {
               "id": 180,
@@ -2944,13 +2923,6 @@
               "cn": "达贡",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon.png",
               "times": 1
-            },
-            {
-              "id": 108,
-              "dname": "Aghanim's Scepter",
-              "cn": "神杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 1
             }
           ]
         },
@@ -2965,18 +2937,18 @@
               "times": 20
             },
             {
+              "id": 108,
+              "dname": "Aghanim's Scepter",
+              "cn": "神杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
+              "times": 20
+            },
+            {
               "id": 1854,
               "dname": "Consecrated Wraps",
               "cn": "圣裹布",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
               "times": 19
-            },
-            {
-              "id": 108,
-              "dname": "Aghanim's Scepter",
-              "cn": "神杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 18
             },
             {
               "id": 256,
@@ -2990,7 +2962,7 @@
               "dname": "Soul Booster",
               "cn": "灵魂之靴",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png",
-              "times": 8
+              "times": 7
             },
             {
               "id": 102,
@@ -3007,17 +2979,24 @@
               "times": 4
             },
             {
-              "id": 235,
-              "dname": "Octarine Core",
-              "cn": "玲珑心",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
-              "times": 4
-            },
-            {
               "id": 58,
               "dname": "Mystic Staff",
               "cn": "神秘法杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
+              "times": 3
+            },
+            {
+              "id": 232,
+              "dname": "Aether Lens",
+              "cn": "虚灵法杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
+              "times": 3
+            },
+            {
+              "id": 235,
+              "dname": "Octarine Core",
+              "cn": "玲珑心",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
               "times": 3
             },
             {
@@ -3039,13 +3018,6 @@
               "dname": "Black King Bar",
               "cn": "黑皇杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
-              "times": 2
-            },
-            {
-              "id": 232,
-              "dname": "Aether Lens",
-              "cn": "虚灵法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
               "times": 2
             },
             {
@@ -3112,6 +3084,20 @@
               "times": 1
             },
             {
+              "id": 236,
+              "dname": "Dragon Lance",
+              "cn": "魔龙枪",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
+              "times": 1
+            },
+            {
+              "id": 252,
+              "dname": "Echo Sabre",
+              "cn": "回音刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/echo_sabre.png",
+              "times": 1
+            },
+            {
               "id": 259,
               "dname": "Kaya",
               "cn": "慧光",
@@ -3119,435 +3105,10 @@
               "times": 1
             },
             {
-              "id": 1944,
-              "dname": "Ristul's Devotion",
-              "cn": "Ristul's Devotion",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png",
-              "times": 1
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": 121,
-      "name": "天涯墨客",
-      "name_en": "Grimstroke",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/grimstroke.png",
-      "roles": [
-        "Support",
-        "Nuker",
-        "Disabler",
-        "Escape"
-      ],
-      "pub_pick": 197979,
-      "pub_win": 103954,
-      "pub_winrate": 52.51,
-      "pub_ban": 0,
-      "pick_share_pct": 0.686,
-      "pro_pick": 15,
-      "pro_win": 10,
-      "pro_winrate": 66.67,
-      "pro_ban": 11,
-      "winrate_rank": 14,
-      "pick_rank": 62,
-      "pro_rank": 28,
-      "is_gap": true,
-      "build_guide": {
-        "start_game_items": {
-          "label": "出门装",
-          "items": [
-            {
-              "id": 16,
-              "dname": "Iron Branch",
-              "cn": "树枝",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 186
-            },
-            {
-              "id": 44,
-              "dname": "Tango",
-              "cn": "吃树",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
-              "times": 100
-            },
-            {
-              "id": 218,
-              "dname": "Observer and Sentry Wards",
-              "cn": "真眼组合",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
-              "times": 98
-            },
-            {
-              "id": 1123,
-              "dname": "Blood Grenade",
-              "cn": "血雾手雷",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png",
-              "times": 95
-            },
-            {
-              "id": 237,
-              "dname": "Faerie Fire",
-              "cn": "仙灵之火",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 66
-            },
-            {
-              "id": 43,
-              "dname": "Sentry Ward",
-              "cn": "岗哨守卫",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png",
-              "times": 54
-            },
-            {
-              "id": 188,
-              "dname": "Smoke of Deceit",
-              "cn": "诡计之雾",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png",
-              "times": 54
-            },
-            {
-              "id": 216,
-              "dname": "Enchanted Mango",
-              "cn": "芒果",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
-              "times": 25
-            },
-            {
-              "id": 42,
-              "dname": "Observer Ward",
-              "cn": "守卫(眼)",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png",
-              "times": 11
-            },
-            {
-              "id": 38,
-              "dname": "Clarity",
-              "cn": "小蓝",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/clarity.png",
-              "times": 5
-            },
-            {
-              "id": 40,
-              "dname": "Dust of Appearance",
-              "cn": "显影之尘",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png",
-              "times": 3
-            },
-            {
-              "id": 39,
-              "dname": "Healing Salve",
-              "cn": "治疗药膏",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/flask.png",
-              "times": 1
-            }
-          ]
-        },
-        "early_game_items": {
-          "label": "前期",
-          "items": [
-            {
-              "id": 180,
-              "dname": "Arcane Boots",
-              "cn": "秘法鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 10
-            },
-            {
-              "id": 1942,
-              "dname": "Bloodslinger",
-              "cn": "Bloodslinger",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodslinger.png",
-              "times": 4
-            },
-            {
-              "id": 41,
-              "dname": "Bottle",
-              "cn": "瓶子",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bottle.png",
-              "times": 1
-            },
-            {
-              "id": 77,
-              "dname": "Null Talisman",
-              "cn": "空灵挂件",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
-              "times": 1
-            },
-            {
-              "id": 92,
-              "dname": "Urn of Shadows",
-              "cn": "骨灰盒",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/urn_of_shadows.png",
-              "times": 1
-            }
-          ]
-        },
-        "mid_game_items": {
-          "label": "中期",
-          "items": [
-            {
-              "id": 180,
-              "dname": "Arcane Boots",
-              "cn": "秘法鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
-              "times": 71
-            },
-            {
-              "id": 609,
-              "dname": "Aghanim's Shard",
-              "cn": "魔晶",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png",
-              "times": 14
-            },
-            {
-              "id": 60,
-              "dname": "Point Booster",
-              "cn": "精气之球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
-              "times": 11
-            },
-            {
-              "id": 1128,
-              "dname": "Pavise",
-              "cn": "大盾",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png",
-              "times": 4
-            },
-            {
-              "id": 254,
-              "dname": "Glimmer Cape",
-              "cn": "微光",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
-              "times": 3
-            },
-            {
-              "id": 1852,
-              "dname": "Essence Distiller",
-              "cn": "精华蒸馏器",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/essence_distiller.png",
-              "times": 3
-            },
-            {
-              "id": 108,
-              "dname": "Aghanim's Scepter",
-              "cn": "神杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 2
-            },
-            {
-              "id": 48,
-              "dname": "Boots of Travel",
-              "cn": "飞鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
-              "times": 1
-            },
-            {
-              "id": 61,
-              "dname": "Vitality Booster",
-              "cn": "活力之球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
-              "times": 1
-            },
-            {
-              "id": 102,
-              "dname": "Force Staff",
-              "cn": "推推",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
-              "times": 1
-            },
-            {
-              "id": 206,
-              "dname": "Rod of Atos",
-              "cn": "阿托斯",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/rod_of_atos.png",
-              "times": 1
-            },
-            {
-              "id": 232,
-              "dname": "Aether Lens",
-              "cn": "虚灵法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
-              "times": 1
-            }
-          ]
-        },
-        "late_game_items": {
-          "label": "后期",
-          "items": [
-            {
-              "id": 108,
-              "dname": "Aghanim's Scepter",
-              "cn": "神杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 33
-            },
-            {
-              "id": 58,
-              "dname": "Mystic Staff",
-              "cn": "神秘法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
-              "times": 10
-            },
-            {
-              "id": 254,
-              "dname": "Glimmer Cape",
-              "cn": "微光",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
-              "times": 10
-            },
-            {
-              "id": 256,
-              "dname": "Aeon Disk",
-              "cn": "盘子",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
-              "times": 10
-            },
-            {
-              "id": 96,
-              "dname": "Scythe of Vyse",
-              "cn": "羊刀",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
-              "times": 9
-            },
-            {
-              "id": 232,
-              "dname": "Aether Lens",
-              "cn": "虚灵法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
-              "times": 7
-            },
-            {
-              "id": 102,
-              "dname": "Force Staff",
-              "cn": "推推",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
-              "times": 4
-            },
-            {
-              "id": 229,
-              "dname": "Solar Crest",
-              "cn": "凝霜",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
-              "times": 4
-            },
-            {
-              "id": 48,
-              "dname": "Boots of Travel",
-              "cn": "飞鞋",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
-              "times": 3
-            },
-            {
-              "id": 271,
-              "dname": "Aghanim's Blessing",
-              "cn": "神杖祝福",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter_2.png",
-              "times": 3
-            },
-            {
-              "id": 81,
-              "dname": "Vladmir's Offering",
-              "cn": "祭品",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vladmir.png",
-              "times": 2
-            },
-            {
-              "id": 100,
-              "dname": "Eul's Scepter of Divinity",
-              "cn": "风杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png",
-              "times": 2
-            },
-            {
-              "id": 116,
-              "dname": "Black King Bar",
-              "cn": "黑皇杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
-              "times": 2
-            },
-            {
-              "id": 129,
-              "dname": "Soul Booster",
-              "cn": "灵魂之靴",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png",
-              "times": 2
-            },
-            {
-              "id": 220,
-              "dname": "Boots of Travel 2",
-              "cn": "飞鞋II",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots_2.png",
-              "times": 2
-            },
-            {
-              "id": 235,
-              "dname": "Octarine Core",
-              "cn": "玲珑心",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
-              "times": 2
-            },
-            {
-              "id": 1854,
-              "dname": "Consecrated Wraps",
-              "cn": "圣裹布",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
-              "times": 2
-            },
-            {
-              "id": 24,
-              "dname": "Ultimate Orb",
-              "cn": "极限法球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
-              "times": 1
-            },
-            {
-              "id": 104,
-              "dname": "Dagon",
-              "cn": "达贡",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon.png",
-              "times": 1
-            },
-            {
-              "id": 176,
-              "dname": "Ethereal Blade",
-              "cn": "虚灵刀",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ethereal_blade.png",
-              "times": 1
-            },
-            {
-              "id": 201,
-              "dname": "Dagon",
-              "cn": "达贡",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_2.png",
-              "times": 1
-            },
-            {
-              "id": 202,
-              "dname": "Dagon",
-              "cn": "达贡",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_3.png",
-              "times": 1
-            },
-            {
-              "id": 203,
-              "dname": "Dagon",
-              "cn": "达贡",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_4.png",
-              "times": 1
-            },
-            {
-              "id": 204,
-              "dname": "Dagon",
-              "cn": "达贡",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_5.png",
-              "times": 1
-            },
-            {
-              "id": 226,
-              "dname": "Lotus Orb",
-              "cn": "莲花",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/lotus_orb.png",
+              "id": 939,
+              "dname": "Harpoon",
+              "cn": "鱼叉",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/harpoon.png",
               "times": 1
             },
             {
@@ -3571,18 +3132,18 @@
         "Escape",
         "Pusher"
       ],
-      "pub_pick": 194777,
-      "pub_win": 101013,
-      "pub_winrate": 51.86,
+      "pub_pick": 195905,
+      "pub_win": 101324,
+      "pub_winrate": 51.72,
       "pub_ban": 0,
-      "pick_share_pct": 0.675,
-      "pro_pick": 6,
-      "pro_win": 5,
-      "pro_winrate": 83.33,
+      "pick_share_pct": 0.687,
+      "pro_pick": 8,
+      "pro_win": 7,
+      "pro_winrate": 87.5,
       "pro_ban": 3,
-      "winrate_rank": 23,
-      "pick_rank": 63,
-      "pro_rank": 53,
+      "winrate_rank": 24,
+      "pick_rank": 62,
+      "pro_rank": 49,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -3593,28 +3154,28 @@
               "dname": "Iron Branch",
               "cn": "树枝",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 143
+              "times": 145
             },
             {
               "id": 237,
               "dname": "Faerie Fire",
               "cn": "仙灵之火",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 129
+              "times": 126
             },
             {
               "id": 36,
               "dname": "Magic Wand",
               "cn": "魔棒",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/magic_wand.png",
-              "times": 53
+              "times": 52
             },
             {
               "id": 44,
               "dname": "Tango",
               "cn": "吃树",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
-              "times": 44
+              "times": 45
             },
             {
               "id": 42,
@@ -3661,14 +3222,14 @@
               "dname": "Falcon Blade",
               "cn": "猎鹰之刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/falcon_blade.png",
-              "times": 44
+              "times": 45
             },
             {
               "id": 75,
               "dname": "Wraith Band",
               "cn": "系带",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wraith_band.png",
-              "times": 12
+              "times": 14
             },
             {
               "id": 569,
@@ -3687,14 +3248,14 @@
               "dname": "Aghanim's Shard",
               "cn": "魔晶",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png",
-              "times": 100
+              "times": 101
             },
             {
               "id": 168,
               "dname": "Desolator",
               "cn": "暗灭",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/desolator.png",
-              "times": 98
+              "times": 100
             },
             {
               "id": 236,
@@ -3708,14 +3269,14 @@
               "dname": "Point Booster",
               "cn": "精气之球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
-              "times": 33
+              "times": 35
             },
             {
               "id": 108,
               "dname": "Aghanim's Scepter",
               "cn": "神杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 17
+              "times": 18
             },
             {
               "id": 149,
@@ -3795,13 +3356,6 @@
               "times": 1
             },
             {
-              "id": 55,
-              "dname": "Hyperstone",
-              "cn": "振魂石",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
-              "times": 1
-            },
-            {
               "id": 63,
               "dname": "Power Treads",
               "cn": "假腿",
@@ -3820,20 +3374,6 @@
               "dname": "Monkey King Bar",
               "cn": "金箍棒",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/monkey_king_bar.png",
-              "times": 1
-            },
-            {
-              "id": 158,
-              "dname": "Mjollnir",
-              "cn": "大雷锤",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mjollnir.png",
-              "times": 1
-            },
-            {
-              "id": 166,
-              "dname": "Maelstrom",
-              "cn": "雷锤",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/maelstrom.png",
               "times": 1
             },
             {
@@ -3874,7 +3414,7 @@
               "dname": "Aghanim's Scepter",
               "cn": "神杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 43
+              "times": 44
             },
             {
               "id": 116,
@@ -3882,6 +3422,13 @@
               "cn": "黑皇杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
               "times": 43
+            },
+            {
+              "id": 24,
+              "dname": "Ultimate Orb",
+              "cn": "极限法球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
+              "times": 38
             },
             {
               "id": 263,
@@ -3896,13 +3443,6 @@
               "cn": "推推",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
               "times": 37
-            },
-            {
-              "id": 24,
-              "dname": "Ultimate Orb",
-              "cn": "极限法球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
-              "times": 36
             },
             {
               "id": 54,
@@ -3944,14 +3484,14 @@
               "dname": "Specialist's Array",
               "cn": "专家阵列",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/specialists_array.png",
-              "times": 15
+              "times": 14
             },
             {
               "id": 1858,
               "dname": "Hydra's Breath",
               "cn": "巨蛇之息",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hydras_breath.png",
-              "times": 13
+              "times": 12
             },
             {
               "id": 225,
@@ -3961,17 +3501,10 @@
               "times": 9
             },
             {
-              "id": 58,
-              "dname": "Mystic Staff",
-              "cn": "神秘法杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
-              "times": 7
-            },
-            {
-              "id": 96,
-              "dname": "Scythe of Vyse",
-              "cn": "羊刀",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
+              "id": 160,
+              "dname": "Eye of Skadi",
+              "cn": "斯嘉蒂之眼",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/skadi.png",
               "times": 7
             },
             {
@@ -3982,10 +3515,17 @@
               "times": 6
             },
             {
-              "id": 160,
-              "dname": "Eye of Skadi",
-              "cn": "斯嘉蒂之眼",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/skadi.png",
+              "id": 58,
+              "dname": "Mystic Staff",
+              "cn": "神秘法杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
+              "times": 6
+            },
+            {
+              "id": 96,
+              "dname": "Scythe of Vyse",
+              "cn": "羊刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
               "times": 6
             },
             {
@@ -4119,6 +3659,424 @@
       }
     },
     {
+      "id": 121,
+      "name": "天涯墨客",
+      "name_en": "Grimstroke",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/grimstroke.png",
+      "roles": [
+        "Support",
+        "Nuker",
+        "Disabler",
+        "Escape"
+      ],
+      "pub_pick": 195086,
+      "pub_win": 102335,
+      "pub_winrate": 52.46,
+      "pub_ban": 0,
+      "pick_share_pct": 0.684,
+      "pro_pick": 19,
+      "pro_win": 10,
+      "pro_winrate": 52.63,
+      "pro_ban": 16,
+      "winrate_rank": 16,
+      "pick_rank": 63,
+      "pro_rank": 26,
+      "is_gap": true,
+      "build_guide": {
+        "start_game_items": {
+          "label": "出门装",
+          "items": [
+            {
+              "id": 16,
+              "dname": "Iron Branch",
+              "cn": "树枝",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
+              "times": 186
+            },
+            {
+              "id": 44,
+              "dname": "Tango",
+              "cn": "吃树",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
+              "times": 100
+            },
+            {
+              "id": 218,
+              "dname": "Observer and Sentry Wards",
+              "cn": "真眼组合",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png",
+              "times": 98
+            },
+            {
+              "id": 1123,
+              "dname": "Blood Grenade",
+              "cn": "血雾手雷",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png",
+              "times": 96
+            },
+            {
+              "id": 237,
+              "dname": "Faerie Fire",
+              "cn": "仙灵之火",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
+              "times": 69
+            },
+            {
+              "id": 43,
+              "dname": "Sentry Ward",
+              "cn": "岗哨守卫",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png",
+              "times": 56
+            },
+            {
+              "id": 188,
+              "dname": "Smoke of Deceit",
+              "cn": "诡计之雾",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png",
+              "times": 50
+            },
+            {
+              "id": 216,
+              "dname": "Enchanted Mango",
+              "cn": "芒果",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
+              "times": 22
+            },
+            {
+              "id": 42,
+              "dname": "Observer Ward",
+              "cn": "守卫(眼)",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png",
+              "times": 12
+            },
+            {
+              "id": 38,
+              "dname": "Clarity",
+              "cn": "小蓝",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/clarity.png",
+              "times": 4
+            },
+            {
+              "id": 40,
+              "dname": "Dust of Appearance",
+              "cn": "显影之尘",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dust.png",
+              "times": 3
+            },
+            {
+              "id": 39,
+              "dname": "Healing Salve",
+              "cn": "治疗药膏",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/flask.png",
+              "times": 1
+            }
+          ]
+        },
+        "early_game_items": {
+          "label": "前期",
+          "items": [
+            {
+              "id": 180,
+              "dname": "Arcane Boots",
+              "cn": "秘法鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
+              "times": 9
+            },
+            {
+              "id": 1942,
+              "dname": "Bloodslinger",
+              "cn": "Bloodslinger",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodslinger.png",
+              "times": 4
+            },
+            {
+              "id": 41,
+              "dname": "Bottle",
+              "cn": "瓶子",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bottle.png",
+              "times": 1
+            },
+            {
+              "id": 77,
+              "dname": "Null Talisman",
+              "cn": "空灵挂件",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
+              "times": 1
+            }
+          ]
+        },
+        "mid_game_items": {
+          "label": "中期",
+          "items": [
+            {
+              "id": 180,
+              "dname": "Arcane Boots",
+              "cn": "秘法鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
+              "times": 72
+            },
+            {
+              "id": 609,
+              "dname": "Aghanim's Shard",
+              "cn": "魔晶",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png",
+              "times": 13
+            },
+            {
+              "id": 60,
+              "dname": "Point Booster",
+              "cn": "精气之球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
+              "times": 12
+            },
+            {
+              "id": 1852,
+              "dname": "Essence Distiller",
+              "cn": "精华蒸馏器",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/essence_distiller.png",
+              "times": 5
+            },
+            {
+              "id": 254,
+              "dname": "Glimmer Cape",
+              "cn": "微光",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
+              "times": 4
+            },
+            {
+              "id": 1128,
+              "dname": "Pavise",
+              "cn": "大盾",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png",
+              "times": 4
+            },
+            {
+              "id": 108,
+              "dname": "Aghanim's Scepter",
+              "cn": "神杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
+              "times": 3
+            },
+            {
+              "id": 48,
+              "dname": "Boots of Travel",
+              "cn": "飞鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
+              "times": 1
+            },
+            {
+              "id": 61,
+              "dname": "Vitality Booster",
+              "cn": "活力之球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
+              "times": 1
+            },
+            {
+              "id": 102,
+              "dname": "Force Staff",
+              "cn": "推推",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
+              "times": 1
+            },
+            {
+              "id": 1854,
+              "dname": "Consecrated Wraps",
+              "cn": "圣裹布",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
+              "times": 1
+            }
+          ]
+        },
+        "late_game_items": {
+          "label": "后期",
+          "items": [
+            {
+              "id": 108,
+              "dname": "Aghanim's Scepter",
+              "cn": "神杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
+              "times": 33
+            },
+            {
+              "id": 254,
+              "dname": "Glimmer Cape",
+              "cn": "微光",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png",
+              "times": 10
+            },
+            {
+              "id": 58,
+              "dname": "Mystic Staff",
+              "cn": "神秘法杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
+              "times": 9
+            },
+            {
+              "id": 256,
+              "dname": "Aeon Disk",
+              "cn": "盘子",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png",
+              "times": 9
+            },
+            {
+              "id": 96,
+              "dname": "Scythe of Vyse",
+              "cn": "羊刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
+              "times": 8
+            },
+            {
+              "id": 232,
+              "dname": "Aether Lens",
+              "cn": "虚灵法杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png",
+              "times": 7
+            },
+            {
+              "id": 102,
+              "dname": "Force Staff",
+              "cn": "推推",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png",
+              "times": 4
+            },
+            {
+              "id": 229,
+              "dname": "Solar Crest",
+              "cn": "凝霜",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
+              "times": 4
+            },
+            {
+              "id": 48,
+              "dname": "Boots of Travel",
+              "cn": "飞鞋",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png",
+              "times": 3
+            },
+            {
+              "id": 271,
+              "dname": "Aghanim's Blessing",
+              "cn": "神杖祝福",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter_2.png",
+              "times": 3
+            },
+            {
+              "id": 81,
+              "dname": "Vladmir's Offering",
+              "cn": "祭品",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vladmir.png",
+              "times": 2
+            },
+            {
+              "id": 116,
+              "dname": "Black King Bar",
+              "cn": "黑皇杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
+              "times": 2
+            },
+            {
+              "id": 129,
+              "dname": "Soul Booster",
+              "cn": "灵魂之靴",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png",
+              "times": 2
+            },
+            {
+              "id": 220,
+              "dname": "Boots of Travel 2",
+              "cn": "飞鞋II",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots_2.png",
+              "times": 2
+            },
+            {
+              "id": 235,
+              "dname": "Octarine Core",
+              "cn": "玲珑心",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png",
+              "times": 2
+            },
+            {
+              "id": 1854,
+              "dname": "Consecrated Wraps",
+              "cn": "圣裹布",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
+              "times": 2
+            },
+            {
+              "id": 24,
+              "dname": "Ultimate Orb",
+              "cn": "极限法球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
+              "times": 1
+            },
+            {
+              "id": 100,
+              "dname": "Eul's Scepter of Divinity",
+              "cn": "风杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png",
+              "times": 1
+            },
+            {
+              "id": 104,
+              "dname": "Dagon",
+              "cn": "达贡",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon.png",
+              "times": 1
+            },
+            {
+              "id": 176,
+              "dname": "Ethereal Blade",
+              "cn": "虚灵刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ethereal_blade.png",
+              "times": 1
+            },
+            {
+              "id": 201,
+              "dname": "Dagon",
+              "cn": "达贡",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_2.png",
+              "times": 1
+            },
+            {
+              "id": 202,
+              "dname": "Dagon",
+              "cn": "达贡",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_3.png",
+              "times": 1
+            },
+            {
+              "id": 203,
+              "dname": "Dagon",
+              "cn": "达贡",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_4.png",
+              "times": 1
+            },
+            {
+              "id": 204,
+              "dname": "Dagon",
+              "cn": "达贡",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dagon_5.png",
+              "times": 1
+            },
+            {
+              "id": 226,
+              "dname": "Lotus Orb",
+              "cn": "莲花",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/lotus_orb.png",
+              "times": 1
+            },
+            {
+              "id": 1944,
+              "dname": "Ristul's Devotion",
+              "cn": "Ristul's Devotion",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png",
+              "times": 1
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": 57,
       "name": "全能骑士",
       "name_en": "Omniknight",
@@ -4128,18 +4086,18 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 193728,
-      "pub_win": 105143,
-      "pub_winrate": 54.27,
+      "pub_pick": 193139,
+      "pub_win": 104902,
+      "pub_winrate": 54.31,
       "pub_ban": 0,
-      "pick_share_pct": 0.672,
-      "pro_pick": 8,
-      "pro_win": 5,
-      "pro_winrate": 62.5,
-      "pro_ban": 10,
+      "pick_share_pct": 0.677,
+      "pro_pick": 6,
+      "pro_win": 3,
+      "pro_winrate": 50.0,
+      "pro_ban": 11,
       "winrate_rank": 3,
       "pick_rank": 64,
-      "pro_rank": 49,
+      "pro_rank": 59,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -4328,7 +4286,7 @@
               "dname": "Dragon Lance",
               "cn": "魔龙枪",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
-              "times": 20
+              "times": 21
             },
             {
               "id": 151,
@@ -4394,13 +4352,6 @@
               "times": 6
             },
             {
-              "id": 61,
-              "dname": "Vitality Booster",
-              "cn": "活力之球",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
-              "times": 4
-            },
-            {
               "id": 67,
               "dname": "Oblivion Staff",
               "cn": "钝刀",
@@ -4413,6 +4364,13 @@
               "cn": "Holy Locket",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png",
               "times": 4
+            },
+            {
+              "id": 61,
+              "dname": "Vitality Booster",
+              "cn": "活力之球",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
+              "times": 3
             },
             {
               "id": 125,
@@ -4545,13 +4503,6 @@
               "dname": "Solar Crest",
               "cn": "凝霜",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png",
-              "times": 1
-            },
-            {
-              "id": 1854,
-              "dname": "Consecrated Wraps",
-              "cn": "圣裹布",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png",
               "times": 1
             }
           ]
@@ -4889,18 +4840,18 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 191473,
-      "pub_win": 80955,
-      "pub_winrate": 42.28,
+      "pub_pick": 189118,
+      "pub_win": 79745,
+      "pub_winrate": 42.17,
       "pub_ban": 0,
-      "pick_share_pct": 0.664,
-      "pro_pick": 1,
+      "pick_share_pct": 0.663,
+      "pro_pick": 2,
       "pro_win": 0,
       "pro_winrate": 0.0,
       "pro_ban": 2,
       "winrate_rank": 128,
       "pick_rank": 65,
-      "pro_rank": 95,
+      "pro_rank": 82,
       "is_gap": false
     },
     {
@@ -4915,42 +4866,18 @@
         "Initiator",
         "Disabler"
       ],
-      "pub_pick": 186052,
-      "pub_win": 91558,
-      "pub_winrate": 49.21,
+      "pub_pick": 185358,
+      "pub_win": 91167,
+      "pub_winrate": 49.18,
       "pub_ban": 0,
-      "pick_share_pct": 0.645,
-      "pro_pick": 9,
-      "pro_win": 5,
-      "pro_winrate": 55.56,
-      "pro_ban": 8,
+      "pick_share_pct": 0.65,
+      "pro_pick": 14,
+      "pro_win": 8,
+      "pro_winrate": 57.14,
+      "pro_ban": 13,
       "winrate_rank": 77,
       "pick_rank": 66,
-      "pro_rank": 44,
-      "is_gap": false
-    },
-    {
-      "id": 137,
-      "name": "兽",
-      "name_en": "Primal Beast",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/primal_beast.png",
-      "roles": [
-        "Initiator",
-        "Durable",
-        "Disabler"
-      ],
-      "pub_pick": 183875,
-      "pub_win": 91008,
-      "pub_winrate": 49.49,
-      "pub_ban": 0,
-      "pick_share_pct": 0.637,
-      "pro_pick": 14,
-      "pro_win": 6,
-      "pro_winrate": 42.86,
-      "pro_ban": 19,
-      "winrate_rank": 69,
-      "pick_rank": 67,
-      "pro_rank": 33,
+      "pro_rank": 35,
       "is_gap": false
     },
     {
@@ -4966,18 +4893,42 @@
         "Durable",
         "Disabler"
       ],
-      "pub_pick": 182240,
-      "pub_win": 85541,
-      "pub_winrate": 46.94,
+      "pub_pick": 183375,
+      "pub_win": 86228,
+      "pub_winrate": 47.02,
       "pub_ban": 0,
-      "pick_share_pct": 0.632,
-      "pro_pick": 37,
-      "pro_win": 15,
-      "pro_winrate": 40.54,
-      "pro_ban": 32,
+      "pick_share_pct": 0.643,
+      "pro_pick": 51,
+      "pro_win": 21,
+      "pro_winrate": 41.18,
+      "pro_ban": 38,
       "winrate_rank": 111,
+      "pick_rank": 67,
+      "pro_rank": 5,
+      "is_gap": false
+    },
+    {
+      "id": 137,
+      "name": "兽",
+      "name_en": "Primal Beast",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/primal_beast.png",
+      "roles": [
+        "Initiator",
+        "Durable",
+        "Disabler"
+      ],
+      "pub_pick": 181572,
+      "pub_win": 89913,
+      "pub_winrate": 49.52,
+      "pub_ban": 0,
+      "pick_share_pct": 0.637,
+      "pro_pick": 15,
+      "pro_win": 8,
+      "pro_winrate": 53.33,
+      "pro_ban": 29,
+      "winrate_rank": 69,
       "pick_rank": 68,
-      "pro_rank": 7,
+      "pro_rank": 32,
       "is_gap": false
     },
     {
@@ -4991,18 +4942,18 @@
         "Disabler",
         "Durable"
       ],
-      "pub_pick": 178268,
-      "pub_win": 93237,
-      "pub_winrate": 52.3,
+      "pub_pick": 178234,
+      "pub_win": 93257,
+      "pub_winrate": 52.32,
       "pub_ban": 0,
-      "pick_share_pct": 0.618,
-      "pro_pick": 1,
-      "pro_win": 1,
-      "pro_winrate": 100.0,
-      "pro_ban": 2,
-      "winrate_rank": 20,
+      "pick_share_pct": 0.625,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 1,
+      "winrate_rank": 18,
       "pick_rank": 69,
-      "pro_rank": 101,
+      "pro_rank": null,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -5603,18 +5554,18 @@
         "Carry",
         "Durable"
       ],
-      "pub_pick": 171165,
-      "pub_win": 87917,
-      "pub_winrate": 51.36,
+      "pub_pick": 169608,
+      "pub_win": 87143,
+      "pub_winrate": 51.38,
       "pub_ban": 0,
-      "pick_share_pct": 0.593,
-      "pro_pick": 4,
+      "pick_share_pct": 0.595,
+      "pro_pick": 5,
       "pro_win": 2,
-      "pro_winrate": 50.0,
-      "pro_ban": 8,
-      "winrate_rank": 26,
+      "pro_winrate": 40.0,
+      "pro_ban": 11,
+      "winrate_rank": 27,
       "pick_rank": 70,
-      "pro_rank": 67,
+      "pro_rank": 66,
       "is_gap": false
     },
     {
@@ -5627,18 +5578,18 @@
         "Initiator",
         "Disabler"
       ],
-      "pub_pick": 170466,
-      "pub_win": 86158,
-      "pub_winrate": 50.54,
+      "pub_pick": 168621,
+      "pub_win": 85034,
+      "pub_winrate": 50.43,
       "pub_ban": 0,
       "pick_share_pct": 0.591,
-      "pro_pick": 33,
-      "pro_win": 18,
-      "pro_winrate": 54.55,
-      "pro_ban": 13,
-      "winrate_rank": 47,
+      "pro_pick": 35,
+      "pro_win": 20,
+      "pro_winrate": 57.14,
+      "pro_ban": 14,
+      "winrate_rank": 51,
       "pick_rank": 71,
-      "pro_rank": 9,
+      "pro_rank": 10,
       "is_gap": false
     },
     {
@@ -5652,16 +5603,16 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 166825,
-      "pub_win": 80677,
-      "pub_winrate": 48.36,
+      "pub_pick": 163879,
+      "pub_win": 79281,
+      "pub_winrate": 48.38,
       "pub_ban": 0,
-      "pick_share_pct": 0.578,
-      "pro_pick": 24,
-      "pro_win": 12,
-      "pro_winrate": 50.0,
-      "pro_ban": 17,
-      "winrate_rank": 92,
+      "pick_share_pct": 0.575,
+      "pro_pick": 25,
+      "pro_win": 10,
+      "pro_winrate": 40.0,
+      "pro_ban": 15,
+      "winrate_rank": 89,
       "pick_rank": 72,
       "pro_rank": 19,
       "is_gap": false
@@ -5679,18 +5630,18 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 163886,
-      "pub_win": 83096,
-      "pub_winrate": 50.7,
+      "pub_pick": 163184,
+      "pub_win": 82670,
+      "pub_winrate": 50.66,
       "pub_ban": 0,
-      "pick_share_pct": 0.568,
-      "pro_pick": 20,
-      "pro_win": 11,
-      "pro_winrate": 55.0,
-      "pro_ban": 12,
+      "pick_share_pct": 0.572,
+      "pro_pick": 27,
+      "pro_win": 15,
+      "pro_winrate": 55.56,
+      "pro_ban": 14,
       "winrate_rank": 41,
       "pick_rank": 73,
-      "pro_rank": 20,
+      "pro_rank": 18,
       "is_gap": false
     },
     {
@@ -5703,15 +5654,15 @@
         "Durable",
         "Initiator"
       ],
-      "pub_pick": 162486,
-      "pub_win": 75214,
-      "pub_winrate": 46.29,
+      "pub_pick": 162899,
+      "pub_win": 75333,
+      "pub_winrate": 46.25,
       "pub_ban": 0,
-      "pick_share_pct": 0.563,
+      "pick_share_pct": 0.571,
       "pro_pick": 1,
       "pro_win": 0,
       "pro_winrate": 0.0,
-      "pro_ban": 7,
+      "pro_ban": 8,
       "winrate_rank": 117,
       "pick_rank": 74,
       "pro_rank": 96,
@@ -5727,66 +5678,17 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 159832,
-      "pub_win": 80622,
-      "pub_winrate": 50.44,
+      "pub_pick": 159719,
+      "pub_win": 80686,
+      "pub_winrate": 50.52,
       "pub_ban": 0,
-      "pick_share_pct": 0.554,
+      "pick_share_pct": 0.56,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 51,
+      "winrate_rank": 48,
       "pick_rank": 75,
-      "pro_rank": null,
-      "is_gap": false
-    },
-    {
-      "id": 145,
-      "name": "凯",
-      "name_en": "Kez",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png",
-      "roles": [
-        "Carry",
-        "Escape",
-        "Disabler"
-      ],
-      "pub_pick": 157531,
-      "pub_win": 71193,
-      "pub_winrate": 45.19,
-      "pub_ban": 0,
-      "pick_share_pct": 0.546,
-      "pro_pick": 25,
-      "pro_win": 12,
-      "pro_winrate": 48.0,
-      "pro_ban": 57,
-      "winrate_rank": 125,
-      "pick_rank": 76,
-      "pro_rank": 18,
-      "is_gap": false
-    },
-    {
-      "id": 15,
-      "name": "雷泽",
-      "name_en": "Razor",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png",
-      "roles": [
-        "Carry",
-        "Durable",
-        "Nuker",
-        "Pusher"
-      ],
-      "pub_pick": 156144,
-      "pub_win": 77875,
-      "pub_winrate": 49.87,
-      "pub_ban": 0,
-      "pick_share_pct": 0.541,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
-      "pro_ban": 0,
-      "winrate_rank": 60,
-      "pick_rank": 77,
       "pro_rank": null,
       "is_gap": false
     },
@@ -5802,18 +5704,93 @@
         "Pusher",
         "Initiator"
       ],
-      "pub_pick": 155413,
-      "pub_win": 78181,
-      "pub_winrate": 50.31,
+      "pub_pick": 156164,
+      "pub_win": 78594,
+      "pub_winrate": 50.33,
       "pub_ban": 0,
-      "pick_share_pct": 0.539,
+      "pick_share_pct": 0.548,
       "pro_pick": 1,
       "pro_win": 1,
       "pro_winrate": 100.0,
       "pro_ban": 2,
       "winrate_rank": 52,
+      "pick_rank": 76,
+      "pro_rank": 98,
+      "is_gap": false
+    },
+    {
+      "id": 145,
+      "name": "凯",
+      "name_en": "Kez",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png",
+      "roles": [
+        "Carry",
+        "Escape",
+        "Disabler"
+      ],
+      "pub_pick": 155351,
+      "pub_win": 70292,
+      "pub_winrate": 45.25,
+      "pub_ban": 0,
+      "pick_share_pct": 0.545,
+      "pro_pick": 31,
+      "pro_win": 18,
+      "pro_winrate": 58.06,
+      "pro_ban": 58,
+      "winrate_rank": 125,
+      "pick_rank": 77,
+      "pro_rank": 12,
+      "is_gap": false
+    },
+    {
+      "id": 15,
+      "name": "雷泽",
+      "name_en": "Razor",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png",
+      "roles": [
+        "Carry",
+        "Durable",
+        "Nuker",
+        "Pusher"
+      ],
+      "pub_pick": 153367,
+      "pub_win": 76403,
+      "pub_winrate": 49.82,
+      "pub_ban": 0,
+      "pick_share_pct": 0.538,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 0,
+      "winrate_rank": 60,
       "pick_rank": 78,
-      "pro_rank": 97,
+      "pro_rank": null,
+      "is_gap": false
+    },
+    {
+      "id": 96,
+      "name": "半人马战行者",
+      "name_en": "Centaur Warrunner",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/centaur.png",
+      "roles": [
+        "Durable",
+        "Initiator",
+        "Disabler",
+        "Nuker",
+        "Escape"
+      ],
+      "pub_pick": 152805,
+      "pub_win": 73680,
+      "pub_winrate": 48.22,
+      "pub_ban": 0,
+      "pick_share_pct": 0.536,
+      "pro_pick": 3,
+      "pro_win": 0,
+      "pro_winrate": 0.0,
+      "pro_ban": 0,
+      "winrate_rank": 96,
+      "pick_rank": 79,
+      "pro_rank": 78,
       "is_gap": false
     },
     {
@@ -5827,17 +5804,17 @@
         "Nuker",
         "Initiator"
       ],
-      "pub_pick": 152938,
-      "pub_win": 80981,
-      "pub_winrate": 52.95,
+      "pub_pick": 152611,
+      "pub_win": 80616,
+      "pub_winrate": 52.82,
       "pub_ban": 0,
-      "pick_share_pct": 0.53,
+      "pick_share_pct": 0.535,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 1,
       "winrate_rank": 11,
-      "pick_rank": 79,
+      "pick_rank": 80,
       "pro_rank": null,
       "is_gap": true,
       "build_guide": {
@@ -6438,32 +6415,6 @@
       }
     },
     {
-      "id": 96,
-      "name": "半人马战行者",
-      "name_en": "Centaur Warrunner",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/centaur.png",
-      "roles": [
-        "Durable",
-        "Initiator",
-        "Disabler",
-        "Nuker",
-        "Escape"
-      ],
-      "pub_pick": 150424,
-      "pub_win": 72407,
-      "pub_winrate": 48.14,
-      "pub_ban": 0,
-      "pick_share_pct": 0.522,
-      "pro_pick": 2,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 0,
-      "winrate_rank": 99,
-      "pick_rank": 80,
-      "pro_rank": 85,
-      "is_gap": false
-    },
-    {
       "id": 129,
       "name": "玛尔斯",
       "name_en": "Mars",
@@ -6474,18 +6425,18 @@
         "Disabler",
         "Durable"
       ],
-      "pub_pick": 147891,
-      "pub_win": 71560,
-      "pub_winrate": 48.39,
+      "pub_pick": 146975,
+      "pub_win": 70936,
+      "pub_winrate": 48.26,
       "pub_ban": 0,
-      "pick_share_pct": 0.513,
+      "pick_share_pct": 0.516,
       "pro_pick": 9,
       "pro_win": 3,
       "pro_winrate": 33.33,
-      "pro_ban": 7,
-      "winrate_rank": 90,
+      "pro_ban": 6,
+      "winrate_rank": 92,
       "pick_rank": 81,
-      "pro_rank": 47,
+      "pro_rank": 48,
       "is_gap": false
     },
     {
@@ -6498,43 +6449,18 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 147368,
-      "pub_win": 70864,
-      "pub_winrate": 48.09,
+      "pub_pick": 145076,
+      "pub_win": 69794,
+      "pub_winrate": 48.11,
       "pub_ban": 0,
-      "pick_share_pct": 0.511,
-      "pro_pick": 2,
+      "pick_share_pct": 0.509,
+      "pro_pick": 3,
       "pro_win": 2,
-      "pro_winrate": 100.0,
-      "pro_ban": 5,
-      "winrate_rank": 102,
+      "pro_winrate": 66.67,
+      "pro_ban": 4,
+      "winrate_rank": 100,
       "pick_rank": 82,
-      "pro_rank": 83,
-      "is_gap": false
-    },
-    {
-      "id": 128,
-      "name": "电炎绝手",
-      "name_en": "Snapfire",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png",
-      "roles": [
-        "Support",
-        "Nuker",
-        "Disabler",
-        "Escape"
-      ],
-      "pub_pick": 143694,
-      "pub_win": 64342,
-      "pub_winrate": 44.78,
-      "pub_ban": 0,
-      "pick_share_pct": 0.498,
-      "pro_pick": 0,
-      "pro_win": 0,
-      "pro_winrate": null,
-      "pro_ban": 0,
-      "winrate_rank": 126,
-      "pick_rank": 83,
-      "pro_rank": null,
+      "pro_rank": 77,
       "is_gap": false
     },
     {
@@ -6549,18 +6475,43 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 143348,
-      "pub_win": 69037,
-      "pub_winrate": 48.16,
+      "pub_pick": 142502,
+      "pub_win": 68722,
+      "pub_winrate": 48.23,
       "pub_ban": 0,
-      "pick_share_pct": 0.497,
+      "pick_share_pct": 0.5,
       "pro_pick": 3,
       "pro_win": 1,
       "pro_winrate": 33.33,
       "pro_ban": 0,
-      "winrate_rank": 98,
+      "winrate_rank": 95,
+      "pick_rank": 83,
+      "pro_rank": 73,
+      "is_gap": false
+    },
+    {
+      "id": 128,
+      "name": "电炎绝手",
+      "name_en": "Snapfire",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png",
+      "roles": [
+        "Support",
+        "Nuker",
+        "Disabler",
+        "Escape"
+      ],
+      "pub_pick": 140922,
+      "pub_win": 63231,
+      "pub_winrate": 44.87,
+      "pub_ban": 0,
+      "pick_share_pct": 0.494,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
+      "pro_ban": 0,
+      "winrate_rank": 126,
       "pick_rank": 84,
-      "pro_rank": 68,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -6572,16 +6523,16 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 135907,
-      "pub_win": 66717,
-      "pub_winrate": 49.09,
+      "pub_pick": 135599,
+      "pub_win": 66507,
+      "pub_winrate": 49.05,
       "pub_ban": 0,
-      "pick_share_pct": 0.471,
-      "pro_pick": 17,
-      "pro_win": 9,
-      "pro_winrate": 52.94,
-      "pro_ban": 45,
-      "winrate_rank": 79,
+      "pick_share_pct": 0.476,
+      "pro_pick": 19,
+      "pro_win": 7,
+      "pro_winrate": 36.84,
+      "pro_ban": 44,
+      "winrate_rank": 80,
       "pick_rank": 85,
       "pro_rank": 25,
       "is_gap": false
@@ -6598,18 +6549,18 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 134885,
-      "pub_win": 68671,
-      "pub_winrate": 50.91,
+      "pub_pick": 133758,
+      "pub_win": 68114,
+      "pub_winrate": 50.92,
       "pub_ban": 0,
-      "pick_share_pct": 0.468,
+      "pick_share_pct": 0.469,
       "pro_pick": 3,
       "pro_win": 1,
       "pro_winrate": 33.33,
       "pro_ban": 3,
       "winrate_rank": 33,
       "pick_rank": 86,
-      "pro_rank": 75,
+      "pro_rank": 79,
       "is_gap": false
     },
     {
@@ -6623,18 +6574,18 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 128568,
-      "pub_win": 60815,
-      "pub_winrate": 47.3,
+      "pub_pick": 125709,
+      "pub_win": 59425,
+      "pub_winrate": 47.27,
       "pub_ban": 0,
-      "pick_share_pct": 0.446,
-      "pro_pick": 1,
+      "pick_share_pct": 0.441,
+      "pro_pick": 0,
       "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 7,
+      "pro_winrate": null,
+      "pro_ban": 5,
       "winrate_rank": 108,
       "pick_rank": 87,
-      "pro_rank": 93,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -6647,18 +6598,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 126248,
-      "pub_win": 62529,
-      "pub_winrate": 49.53,
+      "pub_pick": 124489,
+      "pub_win": 61629,
+      "pub_winrate": 49.51,
       "pub_ban": 0,
-      "pick_share_pct": 0.438,
+      "pick_share_pct": 0.437,
       "pro_pick": 20,
       "pro_win": 7,
       "pro_winrate": 35.0,
-      "pro_ban": 8,
-      "winrate_rank": 68,
+      "pro_ban": 9,
+      "winrate_rank": 70,
       "pick_rank": 88,
-      "pro_rank": 22,
+      "pro_rank": 23,
       "is_gap": false
     },
     {
@@ -6670,41 +6621,18 @@
         "Carry",
         "Escape"
       ],
-      "pub_pick": 125466,
-      "pub_win": 57799,
+      "pub_pick": 124126,
+      "pub_win": 57191,
       "pub_winrate": 46.07,
       "pub_ban": 0,
       "pick_share_pct": 0.435,
-      "pro_pick": 2,
-      "pro_win": 1,
-      "pro_winrate": 50.0,
+      "pro_pick": 1,
+      "pro_win": 0,
+      "pro_winrate": 0.0,
       "pro_ban": 1,
       "winrate_rank": 119,
       "pick_rank": 89,
-      "pro_rank": 80,
-      "is_gap": false
-    },
-    {
-      "id": 45,
-      "name": "帕格纳",
-      "name_en": "Pugna",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/pugna.png",
-      "roles": [
-        "Nuker",
-        "Pusher"
-      ],
-      "pub_pick": 122974,
-      "pub_win": 58208,
-      "pub_winrate": 47.33,
-      "pub_ban": 0,
-      "pick_share_pct": 0.426,
-      "pro_pick": 1,
-      "pro_win": 1,
-      "pro_winrate": 100.0,
-      "pro_ban": 0,
-      "winrate_rank": 107,
-      "pick_rank": 90,
-      "pro_rank": 94,
+      "pro_rank": 95,
       "is_gap": false
     },
     {
@@ -6717,18 +6645,41 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 121468,
-      "pub_win": 58930,
-      "pub_winrate": 48.51,
+      "pub_pick": 121611,
+      "pub_win": 59121,
+      "pub_winrate": 48.61,
       "pub_ban": 0,
-      "pick_share_pct": 0.421,
-      "pro_pick": 5,
-      "pro_win": 2,
-      "pro_winrate": 40.0,
+      "pick_share_pct": 0.427,
+      "pro_pick": 6,
+      "pro_win": 1,
+      "pro_winrate": 16.67,
       "pro_ban": 4,
-      "winrate_rank": 86,
+      "winrate_rank": 84,
+      "pick_rank": 90,
+      "pro_rank": 62,
+      "is_gap": false
+    },
+    {
+      "id": 45,
+      "name": "帕格纳",
+      "name_en": "Pugna",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/pugna.png",
+      "roles": [
+        "Nuker",
+        "Pusher"
+      ],
+      "pub_pick": 120269,
+      "pub_win": 56653,
+      "pub_winrate": 47.11,
+      "pub_ban": 0,
+      "pick_share_pct": 0.422,
+      "pro_pick": 1,
+      "pro_win": 1,
+      "pro_winrate": 100.0,
+      "pro_ban": 0,
+      "winrate_rank": 110,
       "pick_rank": 91,
-      "pro_rank": 60,
+      "pro_rank": 94,
       "is_gap": false
     },
     {
@@ -6741,18 +6692,18 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 120542,
-      "pub_win": 55674,
-      "pub_winrate": 46.19,
+      "pub_pick": 118654,
+      "pub_win": 54864,
+      "pub_winrate": 46.24,
       "pub_ban": 0,
-      "pick_share_pct": 0.418,
-      "pro_pick": 28,
-      "pro_win": 11,
-      "pro_winrate": 39.29,
-      "pro_ban": 75,
+      "pick_share_pct": 0.416,
+      "pro_pick": 33,
+      "pro_win": 17,
+      "pro_winrate": 51.52,
+      "pro_ban": 77,
       "winrate_rank": 118,
       "pick_rank": 92,
-      "pro_rank": 14,
+      "pro_rank": 11,
       "is_gap": false
     },
     {
@@ -6765,16 +6716,16 @@
         "Nuker",
         "Pusher"
       ],
-      "pub_pick": 116782,
-      "pub_win": 53507,
-      "pub_winrate": 45.82,
+      "pub_pick": 116446,
+      "pub_win": 53436,
+      "pub_winrate": 45.89,
       "pub_ban": 0,
-      "pick_share_pct": 0.405,
+      "pick_share_pct": 0.408,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
-      "pro_ban": 5,
-      "winrate_rank": 122,
+      "pro_ban": 6,
+      "winrate_rank": 121,
       "pick_rank": 93,
       "pro_rank": null,
       "is_gap": false
@@ -6790,16 +6741,16 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 115821,
-      "pub_win": 58893,
-      "pub_winrate": 50.85,
+      "pub_pick": 116190,
+      "pub_win": 59103,
+      "pub_winrate": 50.87,
       "pub_ban": 0,
-      "pick_share_pct": 0.402,
+      "pick_share_pct": 0.408,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 2,
-      "winrate_rank": 35,
+      "winrate_rank": 36,
       "pick_rank": 94,
       "pro_rank": null,
       "is_gap": false
@@ -6816,18 +6767,18 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 113957,
-      "pub_win": 53464,
-      "pub_winrate": 46.92,
+      "pub_pick": 112526,
+      "pub_win": 52777,
+      "pub_winrate": 46.9,
       "pub_ban": 0,
       "pick_share_pct": 0.395,
-      "pro_pick": 19,
+      "pro_pick": 24,
       "pro_win": 8,
-      "pro_winrate": 42.11,
-      "pro_ban": 32,
+      "pro_winrate": 33.33,
+      "pro_ban": 43,
       "winrate_rank": 112,
       "pick_rank": 95,
-      "pro_rank": 23,
+      "pro_rank": 20,
       "is_gap": false
     },
     {
@@ -6841,92 +6792,18 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 111941,
-      "pub_win": 57253,
-      "pub_winrate": 51.15,
+      "pub_pick": 111640,
+      "pub_win": 57179,
+      "pub_winrate": 51.22,
       "pub_ban": 0,
-      "pick_share_pct": 0.388,
-      "pro_pick": 27,
-      "pro_win": 12,
-      "pro_winrate": 44.44,
-      "pro_ban": 66,
+      "pick_share_pct": 0.392,
+      "pro_pick": 28,
+      "pro_win": 13,
+      "pro_winrate": 46.43,
+      "pro_ban": 83,
       "winrate_rank": 28,
       "pick_rank": 96,
-      "pro_rank": 15,
-      "is_gap": false
-    },
-    {
-      "id": 98,
-      "name": "伐木机",
-      "name_en": "Timbersaw",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png",
-      "roles": [
-        "Nuker",
-        "Durable",
-        "Escape"
-      ],
-      "pub_pick": 111762,
-      "pub_win": 49478,
-      "pub_winrate": 44.27,
-      "pub_ban": 0,
-      "pick_share_pct": 0.387,
-      "pro_pick": 13,
-      "pro_win": 8,
-      "pro_winrate": 61.54,
-      "pro_ban": 37,
-      "winrate_rank": 127,
-      "pick_rank": 97,
-      "pro_rank": 37,
-      "is_gap": false
-    },
-    {
-      "id": 72,
-      "name": "矮人直升机",
-      "name_en": "Gyrocopter",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
-      "roles": [
-        "Carry",
-        "Nuker",
-        "Disabler"
-      ],
-      "pub_pick": 111203,
-      "pub_win": 51073,
-      "pub_winrate": 45.93,
-      "pub_ban": 0,
-      "pick_share_pct": 0.386,
-      "pro_pick": 2,
-      "pro_win": 1,
-      "pro_winrate": 50.0,
-      "pro_ban": 4,
-      "winrate_rank": 120,
-      "pick_rank": 98,
-      "pro_rank": 82,
-      "is_gap": false
-    },
-    {
-      "id": 108,
-      "name": "深渊领主",
-      "name_en": "Underlord",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/abyssal_underlord.png",
-      "roles": [
-        "Support",
-        "Nuker",
-        "Disabler",
-        "Durable",
-        "Escape"
-      ],
-      "pub_pick": 110597,
-      "pub_win": 54487,
-      "pub_winrate": 49.27,
-      "pub_ban": 0,
-      "pick_share_pct": 0.383,
-      "pro_pick": 4,
-      "pro_win": 2,
-      "pro_winrate": 50.0,
-      "pro_ban": 0,
-      "winrate_rank": 74,
-      "pick_rank": 99,
-      "pro_rank": 66,
+      "pro_rank": 17,
       "is_gap": false
     },
     {
@@ -6942,18 +6819,92 @@
         "Initiator",
         "Nuker"
       ],
-      "pub_pick": 110159,
-      "pub_win": 53271,
-      "pub_winrate": 48.36,
+      "pub_pick": 111063,
+      "pub_win": 53644,
+      "pub_winrate": 48.3,
       "pub_ban": 0,
-      "pick_share_pct": 0.382,
-      "pro_pick": 11,
-      "pro_win": 6,
-      "pro_winrate": 54.55,
-      "pro_ban": 9,
-      "winrate_rank": 91,
+      "pick_share_pct": 0.39,
+      "pro_pick": 15,
+      "pro_win": 9,
+      "pro_winrate": 60.0,
+      "pro_ban": 12,
+      "winrate_rank": 90,
+      "pick_rank": 97,
+      "pro_rank": 30,
+      "is_gap": false
+    },
+    {
+      "id": 98,
+      "name": "伐木机",
+      "name_en": "Timbersaw",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png",
+      "roles": [
+        "Nuker",
+        "Durable",
+        "Escape"
+      ],
+      "pub_pick": 110834,
+      "pub_win": 49106,
+      "pub_winrate": 44.31,
+      "pub_ban": 0,
+      "pick_share_pct": 0.389,
+      "pro_pick": 14,
+      "pro_win": 7,
+      "pro_winrate": 50.0,
+      "pro_ban": 41,
+      "winrate_rank": 127,
+      "pick_rank": 98,
+      "pro_rank": 37,
+      "is_gap": false
+    },
+    {
+      "id": 72,
+      "name": "矮人直升机",
+      "name_en": "Gyrocopter",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
+      "roles": [
+        "Carry",
+        "Nuker",
+        "Disabler"
+      ],
+      "pub_pick": 109775,
+      "pub_win": 50347,
+      "pub_winrate": 45.86,
+      "pub_ban": 0,
+      "pick_share_pct": 0.385,
+      "pro_pick": 6,
+      "pro_win": 3,
+      "pro_winrate": 50.0,
+      "pro_ban": 5,
+      "winrate_rank": 122,
+      "pick_rank": 99,
+      "pro_rank": 60,
+      "is_gap": false
+    },
+    {
+      "id": 108,
+      "name": "深渊领主",
+      "name_en": "Underlord",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/abyssal_underlord.png",
+      "roles": [
+        "Support",
+        "Nuker",
+        "Disabler",
+        "Durable",
+        "Escape"
+      ],
+      "pub_pick": 108228,
+      "pub_win": 53357,
+      "pub_winrate": 49.3,
+      "pub_ban": 0,
+      "pick_share_pct": 0.38,
+      "pro_pick": 4,
+      "pro_win": 2,
+      "pro_winrate": 50.0,
+      "pro_ban": 0,
+      "winrate_rank": 74,
       "pick_rank": 100,
-      "pro_rank": 40,
+      "pro_rank": 72,
       "is_gap": false
     },
     {
@@ -6967,18 +6918,18 @@
         "Durable",
         "Escape"
       ],
-      "pub_pick": 109279,
-      "pub_win": 57286,
-      "pub_winrate": 52.42,
+      "pub_pick": 107978,
+      "pub_win": 56686,
+      "pub_winrate": 52.5,
       "pub_ban": 0,
       "pick_share_pct": 0.379,
-      "pro_pick": 3,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 30,
-      "winrate_rank": 17,
+      "pro_pick": 6,
+      "pro_win": 2,
+      "pro_winrate": 33.33,
+      "pro_ban": 33,
+      "winrate_rank": 14,
       "pick_rank": 101,
-      "pro_rank": 73,
+      "pro_rank": 61,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -6989,21 +6940,21 @@
               "dname": "Iron Branch",
               "cn": "树枝",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 222
+              "times": 226
             },
             {
               "id": 44,
               "dname": "Tango",
               "cn": "吃树",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tango.png",
-              "times": 62
+              "times": 64
             },
             {
               "id": 237,
               "dname": "Faerie Fire",
               "cn": "仙灵之火",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 34
+              "times": 36
             },
             {
               "id": 42,
@@ -7043,34 +6994,34 @@
               "dname": "Helm of the Dominator",
               "cn": "支配头盔",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_dominator.png",
-              "times": 70
+              "times": 66
             },
             {
               "id": 75,
               "dname": "Wraith Band",
               "cn": "系带",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/wraith_band.png",
-              "times": 27
+              "times": 30
             },
             {
               "id": 63,
               "dname": "Power Treads",
               "cn": "假腿",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/power_treads.png",
-              "times": 21
-            },
-            {
-              "id": 50,
-              "dname": "Phase Boots",
-              "cn": "相位",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/phase_boots.png",
-              "times": 2
+              "times": 25
             },
             {
               "id": 77,
               "dname": "Null Talisman",
               "cn": "空灵挂件",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png",
+              "times": 3
+            },
+            {
+              "id": 50,
+              "dname": "Phase Boots",
+              "cn": "相位",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/phase_boots.png",
               "times": 2
             },
             {
@@ -7104,49 +7055,63 @@
               "dname": "Ultimate Orb",
               "cn": "极限法球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png",
-              "times": 65
+              "times": 61
             },
             {
               "id": 635,
               "dname": "Helm of the Overlord",
               "cn": "Helm of the Overlord",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_overlord.png",
-              "times": 65
+              "times": 61
             },
             {
               "id": 55,
               "dname": "Hyperstone",
               "cn": "振魂石",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
-              "times": 56
+              "times": 53
             },
             {
               "id": 9,
               "dname": "Platemail",
               "cn": "板甲",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/platemail.png",
-              "times": 48
+              "times": 45
             },
             {
               "id": 112,
               "dname": "Assault Cuirass",
               "cn": "强袭",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/assault.png",
-              "times": 41
+              "times": 38
             },
             {
               "id": 252,
               "dname": "Echo Sabre",
               "cn": "回音刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/echo_sabre.png",
-              "times": 24
+              "times": 28
             },
             {
               "id": 151,
               "dname": "Armlet of Mordiggian",
               "cn": "臂章",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/armlet.png",
-              "times": 12
+              "times": 13
+            },
+            {
+              "id": 236,
+              "dname": "Dragon Lance",
+              "cn": "魔龙枪",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
+              "times": 13
+            },
+            {
+              "id": 939,
+              "dname": "Harpoon",
+              "cn": "鱼叉",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/harpoon.png",
+              "times": 13
             },
             {
               "id": 63,
@@ -7156,32 +7121,18 @@
               "times": 10
             },
             {
-              "id": 236,
-              "dname": "Dragon Lance",
-              "cn": "魔龙枪",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png",
-              "times": 10
-            },
-            {
-              "id": 939,
-              "dname": "Harpoon",
-              "cn": "鱼叉",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/harpoon.png",
-              "times": 10
+              "id": 116,
+              "dname": "Black King Bar",
+              "cn": "黑皇杖",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
+              "times": 9
             },
             {
               "id": 54,
               "dname": "Sacred Relic",
               "cn": "圣者遗物",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/relic.png",
-              "times": 9
-            },
-            {
-              "id": 116,
-              "dname": "Black King Bar",
-              "cn": "黑皇杖",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
-              "times": 9
+              "times": 8
             },
             {
               "id": 60,
@@ -7205,39 +7156,32 @@
               "times": 7
             },
             {
-              "id": 225,
-              "dname": "Nullifier",
-              "cn": "否决",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/nullifier.png",
-              "times": 7
-            },
-            {
               "id": 170,
               "dname": "Yasha",
               "cn": "夜叉",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
-              "times": 5
+              "times": 6
             },
             {
               "id": 172,
               "dname": "Mask of Madness",
               "cn": "疯脸",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mask_of_madness.png",
-              "times": 5
+              "times": 6
+            },
+            {
+              "id": 225,
+              "dname": "Nullifier",
+              "cn": "否决",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/nullifier.png",
+              "times": 6
             },
             {
               "id": 67,
               "dname": "Oblivion Staff",
               "cn": "钝刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/oblivion_staff.png",
-              "times": 3
-            },
-            {
-              "id": 98,
-              "dname": "Orchid Malevolence",
-              "cn": "紫怨",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png",
-              "times": 3
+              "times": 2
             },
             {
               "id": 69,
@@ -7247,10 +7191,24 @@
               "times": 2
             },
             {
+              "id": 98,
+              "dname": "Orchid Malevolence",
+              "cn": "紫怨",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png",
+              "times": 2
+            },
+            {
               "id": 147,
               "dname": "Manta Style",
               "cn": "分身斧",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/manta.png",
+              "times": 2
+            },
+            {
+              "id": 162,
+              "dname": "Sange",
+              "cn": "散华",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sange.png",
               "times": 2
             },
             {
@@ -7301,6 +7259,13 @@
               "cn": "隐刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/invis_sword.png",
               "times": 1
+            },
+            {
+              "id": 154,
+              "dname": "Sange and Yasha",
+              "cn": "双刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sange_and_yasha.png",
+              "times": 1
             }
           ]
         },
@@ -7326,20 +7291,20 @@
               "dname": "Sacred Relic",
               "cn": "圣者遗物",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/relic.png",
-              "times": 32
-            },
-            {
-              "id": 225,
-              "dname": "Nullifier",
-              "cn": "否决",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/nullifier.png",
-              "times": 30
+              "times": 31
             },
             {
               "id": 112,
               "dname": "Assault Cuirass",
               "cn": "强袭",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/assault.png",
+              "times": 30
+            },
+            {
+              "id": 225,
+              "dname": "Nullifier",
+              "cn": "否决",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/nullifier.png",
               "times": 29
             },
             {
@@ -7347,7 +7312,7 @@
               "dname": "Hyperstone",
               "cn": "振魂石",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
-              "times": 20
+              "times": 21
             },
             {
               "id": 58,
@@ -7364,13 +7329,6 @@
               "times": 10
             },
             {
-              "id": 143,
-              "dname": "Skull Basher",
-              "cn": "晕锤",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/basher.png",
-              "times": 10
-            },
-            {
               "id": 236,
               "dname": "Dragon Lance",
               "cn": "魔龙枪",
@@ -7378,18 +7336,18 @@
               "times": 10
             },
             {
+              "id": 143,
+              "dname": "Skull Basher",
+              "cn": "晕锤",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/basher.png",
+              "times": 9
+            },
+            {
               "id": 939,
               "dname": "Harpoon",
               "cn": "鱼叉",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/harpoon.png",
               "times": 9
-            },
-            {
-              "id": 98,
-              "dname": "Orchid Malevolence",
-              "cn": "紫怨",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png",
-              "times": 8
             },
             {
               "id": 24,
@@ -7403,6 +7361,13 @@
               "dname": "Demon Edge",
               "cn": "恶魔刀锋",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/demon_edge.png",
+              "times": 7
+            },
+            {
+              "id": 98,
+              "dname": "Orchid Malevolence",
+              "cn": "紫怨",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png",
               "times": 7
             },
             {
@@ -7427,13 +7392,6 @@
               "times": 5
             },
             {
-              "id": 250,
-              "dname": "Bloodthorn",
-              "cn": "大紫怨",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodthorn.png",
-              "times": 5
-            },
-            {
               "id": 135,
               "dname": "Monkey King Bar",
               "cn": "金箍棒",
@@ -7441,17 +7399,24 @@
               "times": 4
             },
             {
-              "id": 160,
-              "dname": "Eye of Skadi",
-              "cn": "斯嘉蒂之眼",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/skadi.png",
-              "times": 3
-            },
-            {
               "id": 170,
               "dname": "Yasha",
               "cn": "夜叉",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png",
+              "times": 4
+            },
+            {
+              "id": 250,
+              "dname": "Bloodthorn",
+              "cn": "大紫怨",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodthorn.png",
+              "times": 4
+            },
+            {
+              "id": 160,
+              "dname": "Eye of Skadi",
+              "cn": "斯嘉蒂之眼",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/skadi.png",
               "times": 3
             },
             {
@@ -7511,10 +7476,24 @@
               "times": 2
             },
             {
+              "id": 1953,
+              "dname": "Sabatons of Mordiggian",
+              "cn": "Sabatons of Mordiggian",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/berserkers_sabatons.png",
+              "times": 2
+            },
+            {
               "id": 139,
               "dname": "Butterfly",
               "cn": "蝴蝶",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/butterfly.png",
+              "times": 1
+            },
+            {
+              "id": 154,
+              "dname": "Sange and Yasha",
+              "cn": "双刀",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sange_and_yasha.png",
               "times": 1
             },
             {
@@ -7572,13 +7551,6 @@
               "cn": "Ristul's Devotion",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png",
               "times": 1
-            },
-            {
-              "id": 1953,
-              "dname": "Sabatons of Mordiggian",
-              "cn": "Sabatons of Mordiggian",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/berserkers_sabatons.png",
-              "times": 1
             }
           ]
         }
@@ -7596,18 +7568,18 @@
         "Disabler",
         "Initiator"
       ],
-      "pub_pick": 106523,
-      "pub_win": 50539,
-      "pub_winrate": 47.44,
+      "pub_pick": 105721,
+      "pub_win": 50173,
+      "pub_winrate": 47.46,
       "pub_ban": 0,
-      "pick_share_pct": 0.369,
-      "pro_pick": 6,
+      "pick_share_pct": 0.371,
+      "pro_pick": 7,
       "pro_win": 4,
-      "pro_winrate": 66.67,
-      "pro_ban": 2,
+      "pro_winrate": 57.14,
+      "pro_ban": 5,
       "winrate_rank": 105,
       "pick_rank": 102,
-      "pro_rank": 54,
+      "pro_rank": 56,
       "is_gap": false
     },
     {
@@ -7621,18 +7593,18 @@
         "Initiator",
         "Nuker"
       ],
-      "pub_pick": 104242,
-      "pub_win": 49874,
-      "pub_winrate": 47.84,
+      "pub_pick": 102443,
+      "pub_win": 48905,
+      "pub_winrate": 47.74,
       "pub_ban": 0,
-      "pick_share_pct": 0.361,
-      "pro_pick": 39,
-      "pro_win": 18,
-      "pro_winrate": 46.15,
-      "pro_ban": 77,
+      "pick_share_pct": 0.359,
+      "pro_pick": 40,
+      "pro_win": 22,
+      "pro_winrate": 55.0,
+      "pro_ban": 92,
       "winrate_rank": 104,
       "pick_rank": 103,
-      "pro_rank": 5,
+      "pro_rank": 8,
       "is_gap": false
     },
     {
@@ -7645,18 +7617,18 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 101488,
-      "pub_win": 47968,
-      "pub_winrate": 47.26,
+      "pub_pick": 101115,
+      "pub_win": 47853,
+      "pub_winrate": 47.33,
       "pub_ban": 0,
-      "pick_share_pct": 0.352,
-      "pro_pick": 12,
-      "pro_win": 6,
+      "pick_share_pct": 0.355,
+      "pro_pick": 10,
+      "pro_win": 5,
       "pro_winrate": 50.0,
-      "pro_ban": 21,
-      "winrate_rank": 109,
+      "pro_ban": 17,
+      "winrate_rank": 107,
       "pick_rank": 104,
-      "pro_rank": 38,
+      "pro_rank": 45,
       "is_gap": false
     },
     {
@@ -7670,42 +7642,18 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 100069,
-      "pub_win": 50618,
-      "pub_winrate": 50.58,
+      "pub_pick": 99525,
+      "pub_win": 50395,
+      "pub_winrate": 50.64,
       "pub_ban": 0,
-      "pick_share_pct": 0.347,
-      "pro_pick": 0,
+      "pick_share_pct": 0.349,
+      "pro_pick": 1,
       "pro_win": 0,
-      "pro_winrate": null,
+      "pro_winrate": 0.0,
       "pro_ban": 1,
-      "winrate_rank": 45,
+      "winrate_rank": 42,
       "pick_rank": 105,
-      "pro_rank": null,
-      "is_gap": false
-    },
-    {
-      "id": 33,
-      "name": "谜团",
-      "name_en": "Enigma",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
-      "roles": [
-        "Disabler",
-        "Initiator",
-        "Pusher"
-      ],
-      "pub_pick": 92758,
-      "pub_win": 44758,
-      "pub_winrate": 48.25,
-      "pub_ban": 0,
-      "pick_share_pct": 0.322,
-      "pro_pick": 7,
-      "pro_win": 4,
-      "pro_winrate": 57.14,
-      "pro_ban": 24,
-      "winrate_rank": 93,
-      "pick_rank": 106,
-      "pro_rank": 50,
+      "pro_rank": 103,
       "is_gap": false
     },
     {
@@ -7719,18 +7667,42 @@
         "Durable",
         "Disabler"
       ],
-      "pub_pick": 92572,
-      "pub_win": 45978,
-      "pub_winrate": 49.67,
+      "pub_pick": 91451,
+      "pub_win": 45430,
+      "pub_winrate": 49.68,
       "pub_ban": 0,
       "pick_share_pct": 0.321,
       "pro_pick": 13,
-      "pro_win": 3,
-      "pro_winrate": 23.08,
-      "pro_ban": 20,
-      "winrate_rank": 65,
+      "pro_win": 4,
+      "pro_winrate": 30.77,
+      "pro_ban": 23,
+      "winrate_rank": 66,
+      "pick_rank": 106,
+      "pro_rank": 41,
+      "is_gap": false
+    },
+    {
+      "id": 33,
+      "name": "谜团",
+      "name_en": "Enigma",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
+      "roles": [
+        "Disabler",
+        "Initiator",
+        "Pusher"
+      ],
+      "pub_pick": 91220,
+      "pub_win": 43915,
+      "pub_winrate": 48.14,
+      "pub_ban": 0,
+      "pick_share_pct": 0.32,
+      "pro_pick": 13,
+      "pro_win": 6,
+      "pro_winrate": 46.15,
+      "pro_ban": 25,
+      "winrate_rank": 97,
       "pick_rank": 107,
-      "pro_rank": 35,
+      "pro_rank": 39,
       "is_gap": false
     },
     {
@@ -7745,18 +7717,18 @@
         "Escape",
         "Disabler"
       ],
-      "pub_pick": 90419,
-      "pub_win": 44521,
-      "pub_winrate": 49.24,
+      "pub_pick": 89300,
+      "pub_win": 43950,
+      "pub_winrate": 49.22,
       "pub_ban": 0,
       "pick_share_pct": 0.313,
-      "pro_pick": 6,
-      "pro_win": 3,
-      "pro_winrate": 50.0,
-      "pro_ban": 3,
+      "pro_pick": 7,
+      "pro_win": 2,
+      "pro_winrate": 28.57,
+      "pro_ban": 1,
       "winrate_rank": 76,
       "pick_rank": 108,
-      "pro_rank": 55,
+      "pro_rank": 58,
       "is_gap": false
     },
     {
@@ -7770,18 +7742,18 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 88804,
-      "pub_win": 43005,
-      "pub_winrate": 48.43,
+      "pub_pick": 88942,
+      "pub_win": 42934,
+      "pub_winrate": 48.27,
       "pub_ban": 0,
-      "pick_share_pct": 0.308,
-      "pro_pick": 10,
-      "pro_win": 6,
-      "pro_winrate": 60.0,
-      "pro_ban": 22,
-      "winrate_rank": 89,
+      "pick_share_pct": 0.312,
+      "pro_pick": 14,
+      "pro_win": 8,
+      "pro_winrate": 57.14,
+      "pro_ban": 26,
+      "winrate_rank": 91,
       "pick_rank": 109,
-      "pro_rank": 41,
+      "pro_rank": 34,
       "is_gap": false
     },
     {
@@ -7794,18 +7766,18 @@
         "Nuker",
         "Disabler"
       ],
-      "pub_pick": 87895,
-      "pub_win": 44686,
-      "pub_winrate": 50.84,
+      "pub_pick": 86538,
+      "pub_win": 44056,
+      "pub_winrate": 50.91,
       "pub_ban": 0,
-      "pick_share_pct": 0.305,
+      "pick_share_pct": 0.304,
       "pro_pick": 2,
       "pro_win": 1,
       "pro_winrate": 50.0,
       "pro_ban": 0,
-      "winrate_rank": 36,
+      "winrate_rank": 35,
       "pick_rank": 110,
-      "pro_rank": 86,
+      "pro_rank": 85,
       "is_gap": false
     },
     {
@@ -7818,18 +7790,18 @@
         "Escape",
         "Nuker"
       ],
-      "pub_pick": 87855,
-      "pub_win": 41484,
-      "pub_winrate": 47.22,
+      "pub_pick": 86185,
+      "pub_win": 40721,
+      "pub_winrate": 47.25,
       "pub_ban": 0,
-      "pick_share_pct": 0.305,
-      "pro_pick": 3,
-      "pro_win": 2,
-      "pro_winrate": 66.67,
-      "pro_ban": 6,
-      "winrate_rank": 110,
+      "pick_share_pct": 0.302,
+      "pro_pick": 4,
+      "pro_win": 3,
+      "pro_winrate": 75.0,
+      "pro_ban": 7,
+      "winrate_rank": 109,
       "pick_rank": 111,
-      "pro_rank": 74,
+      "pro_rank": 71,
       "is_gap": false
     },
     {
@@ -7842,42 +7814,18 @@
         "Pusher",
         "Nuker"
       ],
-      "pub_pick": 87339,
-      "pub_win": 40069,
-      "pub_winrate": 45.88,
+      "pub_pick": 85625,
+      "pub_win": 39370,
+      "pub_winrate": 45.98,
       "pub_ban": 0,
-      "pick_share_pct": 0.303,
+      "pick_share_pct": 0.3,
       "pro_pick": 7,
       "pro_win": 5,
       "pro_winrate": 71.43,
-      "pro_ban": 4,
-      "winrate_rank": 121,
+      "pro_ban": 5,
+      "winrate_rank": 120,
       "pick_rank": 112,
-      "pro_rank": 52,
-      "is_gap": false
-    },
-    {
-      "id": 94,
-      "name": "美杜莎",
-      "name_en": "Medusa",
-      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png",
-      "roles": [
-        "Carry",
-        "Disabler",
-        "Durable"
-      ],
-      "pub_pick": 79064,
-      "pub_win": 39235,
-      "pub_winrate": 49.62,
-      "pub_ban": 0,
-      "pick_share_pct": 0.274,
-      "pro_pick": 1,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
-      "pro_ban": 0,
-      "winrate_rank": 67,
-      "pick_rank": 113,
-      "pro_rank": 100,
+      "pro_rank": 57,
       "is_gap": false
     },
     {
@@ -7890,18 +7838,42 @@
         "Escape",
         "Disabler"
       ],
-      "pub_pick": 79032,
-      "pub_win": 39084,
-      "pub_winrate": 49.45,
+      "pub_pick": 77717,
+      "pub_win": 38409,
+      "pub_winrate": 49.42,
       "pub_ban": 0,
-      "pick_share_pct": 0.274,
-      "pro_pick": 10,
+      "pick_share_pct": 0.273,
+      "pro_pick": 11,
       "pro_win": 5,
-      "pro_winrate": 50.0,
-      "pro_ban": 16,
+      "pro_winrate": 45.45,
+      "pro_ban": 22,
       "winrate_rank": 71,
+      "pick_rank": 113,
+      "pro_rank": 44,
+      "is_gap": false
+    },
+    {
+      "id": 94,
+      "name": "美杜莎",
+      "name_en": "Medusa",
+      "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png",
+      "roles": [
+        "Carry",
+        "Disabler",
+        "Durable"
+      ],
+      "pub_pick": 77506,
+      "pub_win": 38504,
+      "pub_winrate": 49.68,
+      "pub_ban": 0,
+      "pick_share_pct": 0.272,
+      "pro_pick": 1,
+      "pro_win": 0,
+      "pro_winrate": 0.0,
+      "pro_ban": 0,
+      "winrate_rank": 67,
       "pick_rank": 114,
-      "pro_rank": 42,
+      "pro_rank": 101,
       "is_gap": false
     },
     {
@@ -7915,18 +7887,18 @@
         "Nuker",
         "Durable"
       ],
-      "pub_pick": 77547,
-      "pub_win": 37994,
-      "pub_winrate": 48.99,
+      "pub_pick": 76713,
+      "pub_win": 37535,
+      "pub_winrate": 48.93,
       "pub_ban": 0,
       "pick_share_pct": 0.269,
-      "pro_pick": 1,
-      "pro_win": 1,
-      "pro_winrate": 100.0,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
       "pro_ban": 0,
       "winrate_rank": 81,
       "pick_rank": 115,
-      "pro_rank": 87,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -7940,16 +7912,16 @@
         "Durable",
         "Nuker"
       ],
-      "pub_pick": 75352,
-      "pub_win": 37539,
-      "pub_winrate": 49.82,
+      "pub_pick": 74322,
+      "pub_win": 36983,
+      "pub_winrate": 49.76,
       "pub_ban": 0,
       "pick_share_pct": 0.261,
-      "pro_pick": 3,
-      "pro_win": 1,
-      "pro_winrate": 33.33,
-      "pro_ban": 3,
-      "winrate_rank": 62,
+      "pro_pick": 4,
+      "pro_win": 2,
+      "pro_winrate": 50.0,
+      "pro_ban": 4,
+      "winrate_rank": 63,
       "pick_rank": 116,
       "pro_rank": 70,
       "is_gap": false
@@ -7967,18 +7939,18 @@
         "Escape",
         "Initiator"
       ],
-      "pub_pick": 68048,
-      "pub_win": 31050,
-      "pub_winrate": 45.63,
+      "pub_pick": 67497,
+      "pub_win": 30701,
+      "pub_winrate": 45.48,
       "pub_ban": 0,
-      "pick_share_pct": 0.236,
-      "pro_pick": 10,
-      "pro_win": 6,
-      "pro_winrate": 60.0,
-      "pro_ban": 14,
+      "pick_share_pct": 0.237,
+      "pro_pick": 9,
+      "pro_win": 5,
+      "pro_winrate": 55.56,
+      "pro_ban": 17,
       "winrate_rank": 123,
       "pick_rank": 117,
-      "pro_rank": 43,
+      "pro_rank": 47,
       "is_gap": false
     },
     {
@@ -7994,18 +7966,18 @@
         "Initiator",
         "Pusher"
       ],
-      "pub_pick": 66520,
-      "pub_win": 35313,
-      "pub_winrate": 53.09,
+      "pub_pick": 66706,
+      "pub_win": 35566,
+      "pub_winrate": 53.32,
       "pub_ban": 0,
-      "pick_share_pct": 0.231,
+      "pick_share_pct": 0.234,
       "pro_pick": 1,
       "pro_win": 0,
       "pro_winrate": 0.0,
-      "pro_ban": 2,
-      "winrate_rank": 8,
+      "pro_ban": 5,
+      "winrate_rank": 7,
       "pick_rank": 118,
-      "pro_rank": 98,
+      "pro_rank": 99,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -8581,18 +8553,18 @@
         "Initiator",
         "Durable"
       ],
-      "pub_pick": 62763,
-      "pub_win": 29279,
-      "pub_winrate": 46.65,
+      "pub_pick": 62256,
+      "pub_win": 29014,
+      "pub_winrate": 46.6,
       "pub_ban": 0,
       "pick_share_pct": 0.218,
-      "pro_pick": 1,
-      "pro_win": 0,
-      "pro_winrate": 0.0,
+      "pro_pick": 2,
+      "pro_win": 1,
+      "pro_winrate": 50.0,
       "pro_ban": 0,
       "winrate_rank": 115,
       "pick_rank": 119,
-      "pro_rank": 103,
+      "pro_rank": 84,
       "is_gap": false
     },
     {
@@ -8607,18 +8579,18 @@
         "Disabler",
         "Nuker"
       ],
-      "pub_pick": 56083,
-      "pub_win": 28491,
-      "pub_winrate": 50.8,
+      "pub_pick": 55767,
+      "pub_win": 28334,
+      "pub_winrate": 50.81,
       "pub_ban": 0,
-      "pick_share_pct": 0.194,
+      "pick_share_pct": 0.196,
       "pro_pick": 29,
-      "pro_win": 15,
-      "pro_winrate": 51.72,
-      "pro_ban": 61,
-      "winrate_rank": 37,
+      "pro_win": 17,
+      "pro_winrate": 58.62,
+      "pro_ban": 69,
+      "winrate_rank": 38,
       "pick_rank": 120,
-      "pro_rank": 13,
+      "pro_rank": 16,
       "is_gap": false
     },
     {
@@ -8631,15 +8603,15 @@
         "Disabler",
         "Support"
       ],
-      "pub_pick": 55919,
-      "pub_win": 26757,
-      "pub_winrate": 47.85,
+      "pub_pick": 53449,
+      "pub_win": 25536,
+      "pub_winrate": 47.78,
       "pub_ban": 0,
-      "pick_share_pct": 0.194,
-      "pro_pick": 18,
-      "pro_win": 9,
+      "pick_share_pct": 0.187,
+      "pro_pick": 20,
+      "pro_win": 10,
       "pro_winrate": 50.0,
-      "pro_ban": 52,
+      "pro_ban": 57,
       "winrate_rank": 103,
       "pick_rank": 121,
       "pro_rank": 24,
@@ -8657,16 +8629,16 @@
         "Pusher",
         "Disabler"
       ],
-      "pub_pick": 53174,
-      "pub_win": 25644,
-      "pub_winrate": 48.23,
+      "pub_pick": 52629,
+      "pub_win": 25279,
+      "pub_winrate": 48.03,
       "pub_ban": 0,
-      "pick_share_pct": 0.184,
+      "pick_share_pct": 0.185,
       "pro_pick": 0,
       "pro_win": 0,
       "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 94,
+      "winrate_rank": 102,
       "pick_rank": 122,
       "pro_rank": null,
       "is_gap": false
@@ -8682,16 +8654,16 @@
         "Nuker",
         "Durable"
       ],
-      "pub_pick": 52710,
-      "pub_win": 26615,
-      "pub_winrate": 50.49,
+      "pub_pick": 52327,
+      "pub_win": 26554,
+      "pub_winrate": 50.75,
       "pub_ban": 0,
-      "pick_share_pct": 0.183,
+      "pick_share_pct": 0.184,
       "pro_pick": 1,
       "pro_win": 1,
       "pro_winrate": 100.0,
       "pro_ban": 0,
-      "winrate_rank": 49,
+      "winrate_rank": 39,
       "pick_rank": 123,
       "pro_rank": 102,
       "is_gap": false
@@ -8709,18 +8681,18 @@
         "Initiator",
         "Escape"
       ],
-      "pub_pick": 51129,
-      "pub_win": 25378,
-      "pub_winrate": 49.64,
+      "pub_pick": 50848,
+      "pub_win": 25267,
+      "pub_winrate": 49.69,
       "pub_ban": 0,
-      "pick_share_pct": 0.177,
-      "pro_pick": 1,
-      "pro_win": 1,
-      "pro_winrate": 100.0,
+      "pick_share_pct": 0.178,
+      "pro_pick": 0,
+      "pro_win": 0,
+      "pro_winrate": null,
       "pro_ban": 0,
-      "winrate_rank": 66,
+      "winrate_rank": 65,
       "pick_rank": 124,
-      "pro_rank": 99,
+      "pro_rank": null,
       "is_gap": false
     },
     {
@@ -8735,18 +8707,18 @@
         "Disabler",
         "Pusher"
       ],
-      "pub_pick": 50103,
-      "pub_win": 26491,
-      "pub_winrate": 52.87,
+      "pub_pick": 49747,
+      "pub_win": 26249,
+      "pub_winrate": 52.76,
       "pub_ban": 0,
       "pick_share_pct": 0.174,
-      "pro_pick": 0,
+      "pro_pick": 1,
       "pro_win": 0,
-      "pro_winrate": null,
+      "pro_winrate": 0.0,
       "pro_ban": 1,
       "winrate_rank": 12,
       "pick_rank": 125,
-      "pro_rank": null,
+      "pro_rank": 100,
       "is_gap": true,
       "build_guide": {
         "start_game_items": {
@@ -8757,14 +8729,14 @@
               "dname": "Iron Branch",
               "cn": "树枝",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png",
-              "times": 173
+              "times": 175
             },
             {
               "id": 216,
               "dname": "Enchanted Mango",
               "cn": "芒果",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png",
-              "times": 68
+              "times": 69
             },
             {
               "id": 44,
@@ -8778,7 +8750,7 @@
               "dname": "Faerie Fire",
               "cn": "仙灵之火",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png",
-              "times": 32
+              "times": 33
             },
             {
               "id": 42,
@@ -8846,14 +8818,14 @@
               "dname": "Tranquil Boots",
               "cn": "草鞋",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/tranquil_boots.png",
-              "times": 53
+              "times": 54
             },
             {
               "id": 185,
               "dname": "Drum of Endurance",
               "cn": "战鼓",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ancient_janggo.png",
-              "times": 38
+              "times": 37
             },
             {
               "id": 73,
@@ -8867,7 +8839,7 @@
               "dname": "Power Treads",
               "cn": "假腿",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/power_treads.png",
-              "times": 5
+              "times": 4
             },
             {
               "id": 69,
@@ -8977,7 +8949,7 @@
               "dname": "Oblivion Staff",
               "cn": "钝刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/oblivion_staff.png",
-              "times": 24
+              "times": 25
             },
             {
               "id": 55,
@@ -8991,21 +8963,21 @@
               "dname": "Orchid Malevolence",
               "cn": "紫怨",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png",
-              "times": 18
+              "times": 19
             },
             {
               "id": 60,
               "dname": "Point Booster",
               "cn": "精气之球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png",
-              "times": 17
+              "times": 16
             },
             {
               "id": 108,
               "dname": "Aghanim's Scepter",
               "cn": "神杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 15
+              "times": 14
             },
             {
               "id": 112,
@@ -9019,7 +8991,7 @@
               "dname": "Vitality Booster",
               "cn": "活力之球",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png",
-              "times": 8
+              "times": 7
             },
             {
               "id": 69,
@@ -9057,13 +9029,6 @@
               "times": 3
             },
             {
-              "id": 206,
-              "dname": "Rod of Atos",
-              "cn": "阿托斯",
-              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/rod_of_atos.png",
-              "times": 2
-            },
-            {
               "id": 125,
               "dname": "Vanguard",
               "cn": "先锋盾",
@@ -9082,6 +9047,13 @@
               "dname": "Arcane Boots",
               "cn": "秘法鞋",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png",
+              "times": 1
+            },
+            {
+              "id": 206,
+              "dname": "Rod of Atos",
+              "cn": "阿托斯",
+              "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/rod_of_atos.png",
               "times": 1
             },
             {
@@ -9143,35 +9115,35 @@
               "dname": "Assault Cuirass",
               "cn": "强袭",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/assault.png",
-              "times": 31
+              "times": 30
             },
             {
               "id": 108,
               "dname": "Aghanim's Scepter",
               "cn": "神杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png",
-              "times": 27
+              "times": 28
             },
             {
               "id": 55,
               "dname": "Hyperstone",
               "cn": "振魂石",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png",
-              "times": 25
+              "times": 24
             },
             {
               "id": 58,
               "dname": "Mystic Staff",
               "cn": "神秘法杖",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png",
-              "times": 18
+              "times": 17
             },
             {
               "id": 96,
               "dname": "Scythe of Vyse",
               "cn": "羊刀",
               "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
-              "times": 14
+              "times": 13
             },
             {
               "id": 931,
@@ -9315,9 +9287,9 @@
         "Disabler",
         "Escape"
       ],
-      "pub_pick": 49488,
-      "pub_win": 23072,
-      "pub_winrate": 46.62,
+      "pub_pick": 49068,
+      "pub_win": 22754,
+      "pub_winrate": 46.37,
       "pub_ban": 0,
       "pick_share_pct": 0.172,
       "pro_pick": 0,
@@ -9338,18 +9310,18 @@
         "Support",
         "Pusher"
       ],
-      "pub_pick": 43201,
-      "pub_win": 21638,
-      "pub_winrate": 50.09,
+      "pub_pick": 42920,
+      "pub_win": 21453,
+      "pub_winrate": 49.98,
       "pub_ban": 0,
-      "pick_share_pct": 0.15,
-      "pro_pick": 13,
-      "pro_win": 8,
-      "pro_winrate": 61.54,
-      "pro_ban": 93,
+      "pick_share_pct": 0.151,
+      "pro_pick": 15,
+      "pro_win": 10,
+      "pro_winrate": 66.67,
+      "pro_ban": 108,
       "winrate_rank": 56,
       "pick_rank": 127,
-      "pro_rank": 36,
+      "pro_rank": 29,
       "is_gap": false
     },
     {
@@ -9362,18 +9334,18 @@
         "Pusher",
         "Durable"
       ],
-      "pub_pick": 34542,
-      "pub_win": 16116,
-      "pub_winrate": 46.66,
+      "pub_pick": 33879,
+      "pub_win": 15875,
+      "pub_winrate": 46.86,
       "pub_ban": 0,
-      "pick_share_pct": 0.12,
+      "pick_share_pct": 0.119,
       "pro_pick": 7,
       "pro_win": 4,
       "pro_winrate": 57.14,
-      "pro_ban": 31,
-      "winrate_rank": 114,
+      "pro_ban": 27,
+      "winrate_rank": 113,
       "pick_rank": 128,
-      "pro_rank": 51,
+      "pro_rank": 53,
       "is_gap": false
     }
   ],
@@ -9385,32 +9357,32 @@
     88,
     4,
     92,
-    121,
     77,
+    121,
     95,
-    56,
-    87
+    87,
+    56
   ],
   "summary": {
     "total_heroes": 128,
     "gap_count": 12,
-    "pro_sample_heroes": 104
+    "pro_sample_heroes": 103
   },
   "highlights": {
     "version_label": "7.41e",
     "top_winrate_hero": {
       "name": "亚巴顿",
-      "winrate": 55.83,
+      "winrate": 55.9,
       "pick_rank": 29
     },
     "top_pick_hero": {
       "name": "Bex",
-      "pick": 1341539,
-      "winrate": 49.15
+      "pick": 1238426,
+      "winrate": 49.6
     },
     "top_gap_hero": {
       "name": "全能骑士",
-      "winrate": 54.27,
+      "winrate": 54.31,
       "pick_rank": 64
     },
     "hot_ban_hero": null
